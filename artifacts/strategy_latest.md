@@ -1,18 +1,17 @@
-# EPL AI Pundit Strategy - 2026-11-28
+# EPL AI Pundit Strategy - 2026-11-29
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This week features some tough matchups, particularly with Everton facing Liverpool, where the away side looks strong. The standout value bet is backing Hull City in their clash with Crystal Palace, who are struggling with form.
+This gameweek features intriguing matchups, particularly Crystal Palace against Hull City, where Palace is struggling but still favoured. Look out for the double chance bets involving Everton vs Liverpool and Arsenal vs Man City as both home sides have low win probabilities.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-In the strong fades, Ipswich Town is facing a tough time against Aston Villa, who are in better form and should take advantage of Ipswich's struggles. Everton's odds against Liverpool suggest a clear away advantage, making a strong fade there as well. For double chances, consider Hull City against Crystal Palace; the home side is in dire form with five consecutive losses. Sunderland against Tottenham also fits the double chance model as both teams have their challenges, yet Sunderland's home form could surprise. The model's COLD streak should raise caution in these bets.
+Starting with the strong fades, Everton hosting Liverpool presents a tough call for the home side, who are in shaky form, making backing Liverpool a smart move. In the double chance bets, Brighton against Newcastle is worth considering, as Brighton's home strength suggests a draw or away win is likely. Arsenal hosting Manchester City also fits this category, as both teams are in solid form, but backing City is safer. Lastly, the Fulham vs Bournemouth and Sunderland vs Tottenham matches are too close to call and should be skipped. The model is currently MIXED over its last 101 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Brighton vs Newcastle** - This matchup is too close to call, with both teams showing inconsistent form.
 
 ## Model Form
-Model is COLD — 61.4% accuracy over last 101 confident predictions. EDGE profit: -1.26 units.
+Model is MIXED — 61.4% accuracy over last 101 confident predictions. EDGE profit: -1.26 units.
