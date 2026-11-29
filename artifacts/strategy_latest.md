@@ -2,16 +2,17 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features a standout value bet with Fulham facing a strong Bournemouth side, while the biggest mismatch is Everton against Liverpool, where the home team is outclassed. Keep an eye on the injury news as it could impact the outcomes.
+This week, the standout value bet comes from the Sunderland vs Tottenham fixture, where the home side's chances are weak. Expect a tough battle in the double chance bets, particularly with Arsenal facing Man City, given their recent form.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-The model indicates a strong fade on both Everton against Liverpool and Crystal Palace against Hull City, with Everton's poor form and Palace's desperate situation making the away teams very appealing. For those considering double chances, Brighton versus Newcastle offers value in backing the away team or a draw, while Sunderland hosting Tottenham presents another solid double chance opportunity as the home side is struggling. Overall, the model is currently COLD, so caution is advised.
+In the strong fade category, Crystal Palace's woeful home form continues, making it a solid choice to back Hull City for the win. Fulham are similarly struggling, and Bournemouth's recent away form makes them a good bet to secure points. For double chance, Sunderland's matchup against Tottenham looks promising, as they're poised to either draw or win against a shaky Spurs side. Brighton's clash with Newcastle is too close to call, so it's best to skip that one altogether. The model is currently COLD over its last 101 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
+- **Brighton vs Newcastle** - Brighton and Newcastle present an evenly matched contest, making it too close to call. Both teams have their strengths and weaknesses, but the lack of clear form signals means it's best to skip this fixture.
 
 ## Model Form
 Model is COLD — 61.4% accuracy over last 101 confident predictions. EDGE profit: -1.26 units.
