@@ -33,6 +33,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install system dependencies
+        run: sudo apt-get install -y libxml2-dev libxslt1-dev
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 
@@ -66,7 +69,6 @@ jobs:
           if [ -f data/processed/results_merged.csv ]; then
             git add data/processed/results_merged.csv
           fi
-          # Add training metadata so the page shows the latest accuracy
           if [ -f artifacts/train_report.json ]; then
             git add artifacts/train_report.json
           fi
