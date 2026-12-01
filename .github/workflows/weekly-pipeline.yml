@@ -7,16 +7,18 @@ on:
   schedule:
     # Summer BST (UTC+1)
     - cron: '30 10 * * *'   # 11:30 BST → 1hr before 12:30
+    - cron: '0 12 * * *'    # 13:00 BST → 1hr before 14:00
     - cron: '0 13 * * *'    # 14:00 BST → 1hr before 15:00
     - cron: '30 15 * * *'   # 16:30 BST → 1hr before 17:30
     - cron: '0 18 * * *'    # 19:00 BST → 1hr before 20:00
-    - cron: '0 12 * * *'    # 13:00 BST → 1hr before 14:00 (Sunday)
+    - cron: '30 17 * * *'   # 18:30 BST → 1hr before 19:30
     # Winter GMT (UTC+0)
     - cron: '30 11 * * *'   # 11:30 GMT → 1hr before 12:30
+    - cron: '0 13 * * *'    # 13:00 GMT → 1hr before 14:00
     - cron: '0 14 * * *'    # 14:00 GMT → 1hr before 15:00
     - cron: '30 16 * * *'   # 16:30 GMT → 1hr before 17:30
     - cron: '0 19 * * *'    # 19:00 GMT → 1hr before 20:00
-    - cron: '0 13 * * *'    # 13:00 GMT → 1hr before 14:00 (Sunday)
+    - cron: '30 18 * * *'   # 18:30 GMT → 1hr before 19:30
   workflow_dispatch:
 
 jobs:
