@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-01
+# EPL AI Pundit Strategy - 2026-12-03
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Bournemouth looks set to capitalize on their excellent home form against Hull City, making them a standout value bet. Meanwhile, Aston Villa's struggles continue, and they face a tough challenge against Crystal Palace, who are fighting to escape the relegation zone.
+Bournemouth stands out as a confident bet against Hull City, given their solid home form. The biggest mismatch is the clash between Chelsea and Liverpool, where Chelsea’s struggles are evident against a high-flying Liverpool side.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-For those looking to take a chance, the match between Aston Villa and Crystal Palace represents a double chance — backing Palace to win or draw is advisable given Villa's inconsistent form. Similarly, Brentford against Man City is another double chance bet; City is a tough opponent, but the odds favor a close match. Everton hosting Fulham is too close to call, making it an avoid. The model is HOT and in strong form, so trust these signals this week.
+In terms of strong fades, Aston Villa vs Crystal Palace looks tricky, but the model suggests backing the home side is not wise given their poor form. For those considering double chances, Brentford against Man City is a good option, as recent performances indicate a chance for the away side to take points. Everton vs Fulham is too close to call, making it a skip this week. The model is currently HOT and in strong form, trusting the signals here could lead to solid returns.
 
 ## Value Bets (EDGE)
 
