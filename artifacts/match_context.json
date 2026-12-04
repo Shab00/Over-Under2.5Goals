@@ -1,23 +1,23 @@
 {
-  "computed_at": "2026-12-03T10:55:34.828933+00:00",
+  "computed_at": "2026-12-04T17:40:17.797269+00:00",
   "gameweek_start": "2026-12-04T00:00:00+00:00",
   "gameweek_end": "2026-12-07T23:59:00+00:00",
   "model_performance": {
-    "total_predictions": 110,
-    "avoid_count": 10,
-    "overall_accuracy_pct": 62.7,
+    "total_predictions": 119,
+    "avoid_count": 11,
+    "overall_accuracy_pct": 61.3,
     "edge_count": 15,
     "edge_accuracy_pct": 53.3,
     "edge_profit": -1.26,
-    "fade_count": 89,
-    "fade_accuracy_pct": 62.9,
-    "streak_label": "HOT",
-    "streak_string": "W L W W W",
+    "fade_count": 98,
+    "fade_accuracy_pct": 61.2,
+    "streak_label": "MIXED",
+    "streak_string": "L W L L W",
     "streak_last5": [
-      true,
       false,
       true,
-      true,
+      false,
+      false,
       true
     ]
   },
@@ -25,241 +25,241 @@
     {
       "position": 1,
       "team": "Arsenal",
-      "played": 12,
+      "played": 13,
       "won": 9,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 1,
-      "goals_for": 19,
-      "goals_against": 9,
+      "goals_for": 20,
+      "goals_against": 10,
       "goal_difference": 10,
-      "points": 29
+      "points": 30
     },
     {
       "position": 2,
       "team": "Man City",
-      "played": 12,
-      "won": 7,
+      "played": 13,
+      "won": 8,
       "drawn": 2,
       "lost": 3,
-      "goals_for": 24,
+      "goals_for": 26,
       "goals_against": 16,
-      "goal_difference": 8,
-      "points": 23
+      "goal_difference": 10,
+      "points": 26
     },
     {
       "position": 3,
-      "team": "Brighton",
-      "played": 12,
+      "team": "Liverpool",
+      "played": 13,
       "won": 7,
-      "drawn": 1,
+      "drawn": 4,
+      "lost": 2,
+      "goals_for": 21,
+      "goals_against": 12,
+      "goal_difference": 9,
+      "points": 25
+    },
+    {
+      "position": 4,
+      "team": "Brighton",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
       "lost": 4,
       "goals_for": 26,
       "goals_against": 10,
       "goal_difference": 16,
-      "points": 22
-    },
-    {
-      "position": 4,
-      "team": "Liverpool",
-      "played": 12,
-      "won": 6,
-      "drawn": 4,
-      "lost": 2,
-      "goals_for": 19,
-      "goals_against": 11,
-      "goal_difference": 8,
-      "points": 22
+      "points": 23
     },
     {
       "position": 5,
       "team": "Bournemouth",
-      "played": 12,
+      "played": 13,
       "won": 6,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 3,
       "goals_for": 20,
       "goals_against": 15,
       "goal_difference": 5,
-      "points": 21
+      "points": 22
     },
     {
       "position": 6,
       "team": "Brentford",
-      "played": 12,
+      "played": 13,
       "won": 5,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 2,
-      "goals_for": 24,
-      "goals_against": 11,
+      "goals_for": 25,
+      "goals_against": 12,
       "goal_difference": 13,
-      "points": 20
+      "points": 21
     },
     {
       "position": 7,
       "team": "Leeds",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 5,
-      "lost": 2,
+      "lost": 3,
       "goals_for": 17,
-      "goals_against": 9,
-      "goal_difference": 8,
+      "goals_against": 11,
+      "goal_difference": 6,
       "points": 20
     },
     {
       "position": 8,
       "team": "Tottenham",
-      "played": 12,
+      "played": 13,
       "won": 5,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 4,
-      "goals_for": 14,
-      "goals_against": 11,
+      "goals_for": 15,
+      "goals_against": 12,
+      "goal_difference": 3,
+      "points": 19
+    },
+    {
+      "position": 9,
+      "team": "Chelsea",
+      "played": 13,
+      "won": 6,
+      "drawn": 1,
+      "lost": 6,
+      "goals_for": 24,
+      "goals_against": 24,
+      "goal_difference": 0,
+      "points": 19
+    },
+    {
+      "position": 10,
+      "team": "Newcastle",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 18,
+      "goals_against": 19,
+      "goal_difference": -1,
+      "points": 19
+    },
+    {
+      "position": 11,
+      "team": "Hull",
+      "played": 13,
+      "won": 4,
+      "drawn": 6,
+      "lost": 3,
+      "goals_for": 17,
+      "goals_against": 14,
       "goal_difference": 3,
       "points": 18
     },
     {
-      "position": 9,
-      "team": "Hull",
-      "played": 12,
-      "won": 4,
-      "drawn": 5,
-      "lost": 3,
-      "goals_for": 16,
-      "goals_against": 13,
-      "goal_difference": 3,
-      "points": 17
-    },
-    {
-      "position": 10,
-      "team": "Everton",
-      "played": 12,
-      "won": 4,
-      "drawn": 5,
-      "lost": 3,
-      "goals_for": 13,
-      "goals_against": 15,
-      "goal_difference": -2,
-      "points": 17
-    },
-    {
-      "position": 11,
-      "team": "Chelsea",
-      "played": 12,
-      "won": 5,
-      "drawn": 1,
-      "lost": 6,
-      "goals_for": 22,
-      "goals_against": 23,
-      "goal_difference": -1,
-      "points": 16
-    },
-    {
       "position": 12,
-      "team": "Newcastle",
-      "played": 12,
+      "team": "Aston Villa",
+      "played": 13,
       "won": 4,
-      "drawn": 4,
-      "lost": 4,
-      "goals_for": 16,
-      "goals_against": 18,
+      "drawn": 6,
+      "lost": 3,
+      "goals_for": 18,
+      "goals_against": 20,
       "goal_difference": -2,
-      "points": 16
+      "points": 18
     },
     {
       "position": 13,
-      "team": "Aston Villa",
-      "played": 12,
-      "won": 3,
-      "drawn": 6,
-      "lost": 3,
-      "goals_for": 16,
-      "goals_against": 19,
+      "team": "Everton",
+      "played": 13,
+      "won": 4,
+      "drawn": 5,
+      "lost": 4,
+      "goals_for": 14,
+      "goals_against": 17,
       "goal_difference": -3,
-      "points": 15
+      "points": 17
     },
     {
       "position": 14,
-      "team": "Nott'm Forest",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "goals_for": 12,
-      "goals_against": 17,
-      "goal_difference": -5,
-      "points": 12
+      "team": "Coventry",
+      "played": 13,
+      "won": 5,
+      "drawn": 0,
+      "lost": 8,
+      "goals_for": 15,
+      "goals_against": 24,
+      "goal_difference": -9,
+      "points": 15
     },
     {
       "position": 15,
-      "team": "Ipswich",
-      "played": 12,
+      "team": "Nott'm Forest",
+      "played": 13,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 6,
-      "goals_for": 17,
-      "goals_against": 24,
-      "goal_difference": -7,
-      "points": 12
+      "goals_for": 13,
+      "goals_against": 18,
+      "goal_difference": -5,
+      "points": 13
     },
     {
       "position": 16,
-      "team": "Coventry",
-      "played": 12,
-      "won": 4,
-      "drawn": 0,
-      "lost": 8,
+      "team": "Fulham",
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
       "goals_for": 13,
-      "goals_against": 24,
-      "goal_difference": -11,
+      "goals_against": 16,
+      "goal_difference": -3,
       "points": 12
     },
     {
       "position": 17,
-      "team": "Fulham",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "goals_for": 12,
-      "goals_against": 15,
-      "goal_difference": -3,
-      "points": 11
+      "team": "Ipswich",
+      "played": 13,
+      "won": 3,
+      "drawn": 3,
+      "lost": 7,
+      "goals_for": 17,
+      "goals_against": 26,
+      "goal_difference": -9,
+      "points": 12
     },
     {
       "position": 18,
       "team": "Sunderland",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 3,
-      "lost": 7,
-      "goals_for": 8,
-      "goals_against": 19,
-      "goal_difference": -11,
+      "lost": 8,
+      "goals_for": 9,
+      "goals_against": 21,
+      "goal_difference": -12,
       "points": 9
     },
     {
       "position": 19,
       "team": "Man United",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 5,
-      "lost": 6,
-      "goals_for": 14,
-      "goals_against": 27,
-      "goal_difference": -13,
+      "lost": 7,
+      "goals_for": 15,
+      "goals_against": 29,
+      "goal_difference": -14,
       "points": 8
     },
     {
       "position": 20,
       "team": "Crystal Palace",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 1,
-      "lost": 9,
-      "goals_for": 14,
-      "goals_against": 30,
-      "goal_difference": -16,
+      "lost": 10,
+      "goals_for": 15,
+      "goals_against": 32,
+      "goal_difference": -17,
       "points": 7
     }
   ],
@@ -280,36 +280,36 @@
       "bet_description": "Back Away Win or Draw (X2)",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 15,
-        "current_season_games": 12,
+        "current_season_pts": 18,
+        "current_season_games": 13,
         "pts_last5": 7,
         "gf_last5": 9,
         "ga_last5": 8,
         "wins_last5": 1,
-        "form_string": "W D D D D"
+        "form_string": "D D D D W"
       },
       "away_team_form": {
         "current_season_pts": 7,
-        "current_season_games": 12,
+        "current_season_games": 13,
         "pts_last5": 0,
-        "gf_last5": 5,
+        "gf_last5": 6,
         "ga_last5": 13,
         "wins_last5": 0,
         "form_string": "L L L L L"
       },
       "home_team_home_form": {
-        "pts_last5": 6,
-        "wins_last5": 1,
-        "gf_last5": 6,
-        "ga_last5": 6,
-        "form_string": "L D W D D"
+        "pts_last5": 9,
+        "wins_last5": 2,
+        "gf_last5": 7,
+        "ga_last5": 5,
+        "form_string": "D W D D W"
       },
       "away_team_away_form": {
-        "pts_last5": 4,
-        "wins_last5": 1,
-        "gf_last5": 5,
+        "pts_last5": 1,
+        "wins_last5": 0,
+        "gf_last5": 3,
         "ga_last5": 12,
-        "form_string": "W D L L L"
+        "form_string": "D L L L L"
       },
       "h2h": {
         "home_wins": 0,
@@ -318,7 +318,7 @@
         "home_gf_avg": 1.0,
         "summary": "Home 0W 2D 3L in last 5 meetings"
       },
-      "home_league_position": 13,
+      "home_league_position": 12,
       "away_league_position": 20,
       "referee": null,
       "home_news": [],
@@ -340,29 +340,29 @@
       "bet_description": "Back Home to Win",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 21,
-        "current_season_games": 12,
-        "pts_last5": 15,
-        "gf_last5": 11,
+        "current_season_pts": 22,
+        "current_season_games": 13,
+        "pts_last5": 13,
+        "gf_last5": 8,
         "ga_last5": 2,
-        "wins_last5": 5,
-        "form_string": "W W W W W"
+        "wins_last5": 4,
+        "form_string": "W W W W D"
       },
       "away_team_form": {
-        "current_season_pts": 17,
-        "current_season_games": 12,
+        "current_season_pts": 18,
+        "current_season_games": 13,
         "pts_last5": 8,
         "gf_last5": 8,
         "ga_last5": 6,
         "wins_last5": 2,
-        "form_string": "D D L W W"
+        "form_string": "D L W W D"
       },
       "home_team_home_form": {
         "pts_last5": 10,
         "wins_last5": 3,
-        "gf_last5": 8,
-        "ga_last5": 3,
-        "form_string": "D L W W W"
+        "gf_last5": 6,
+        "ga_last5": 1,
+        "form_string": "L W W W D"
       },
       "away_team_away_form": {
         "pts_last5": 4,
@@ -379,7 +379,7 @@
         "summary": "Limited h2h data (2 matches found)"
       },
       "home_league_position": 5,
-      "away_league_position": 9,
+      "away_league_position": 11,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -400,29 +400,29 @@
       "bet_description": "Back Away Win or Draw (X2)",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 20,
-        "current_season_games": 12,
+        "current_season_pts": 21,
+        "current_season_games": 13,
         "pts_last5": 10,
         "gf_last5": 11,
         "ga_last5": 3,
         "wins_last5": 3,
-        "form_string": "D W L W W"
+        "form_string": "W L W W D"
       },
       "away_team_form": {
-        "current_season_pts": 23,
-        "current_season_games": 12,
-        "pts_last5": 2,
-        "gf_last5": 5,
-        "ga_last5": 9,
-        "wins_last5": 0,
-        "form_string": "L L L D D"
+        "current_season_pts": 26,
+        "current_season_games": 13,
+        "pts_last5": 5,
+        "gf_last5": 6,
+        "ga_last5": 7,
+        "wins_last5": 1,
+        "form_string": "L L D D W"
       },
       "home_team_home_form": {
         "pts_last5": 10,
         "wins_last5": 3,
         "gf_last5": 11,
         "ga_last5": 3,
-        "form_string": "D W L W W"
+        "form_string": "W L W W D"
       },
       "away_team_away_form": {
         "pts_last5": 7,
@@ -460,29 +460,29 @@
       "bet_description": "Back Away Win or Draw (X2)",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 16,
-        "current_season_games": 12,
-        "pts_last5": 3,
-        "gf_last5": 5,
-        "ga_last5": 10,
-        "wins_last5": 1,
-        "form_string": "L W L L L"
+        "current_season_pts": 19,
+        "current_season_games": 13,
+        "pts_last5": 6,
+        "gf_last5": 7,
+        "ga_last5": 9,
+        "wins_last5": 2,
+        "form_string": "W L L L W"
       },
       "away_team_form": {
-        "current_season_pts": 22,
-        "current_season_games": 12,
+        "current_season_pts": 25,
+        "current_season_games": 13,
         "pts_last5": 10,
         "gf_last5": 10,
-        "ga_last5": 3,
+        "ga_last5": 4,
         "wins_last5": 3,
-        "form_string": "W L W W D"
+        "form_string": "L W W D W"
       },
       "home_team_home_form": {
-        "pts_last5": 7,
-        "wins_last5": 2,
+        "pts_last5": 9,
+        "wins_last5": 3,
         "gf_last5": 10,
-        "ga_last5": 9,
-        "form_string": "D W L W L"
+        "ga_last5": 8,
+        "form_string": "W L W L W"
       },
       "away_team_away_form": {
         "pts_last5": 13,
@@ -498,8 +498,8 @@
         "home_gf_avg": 2.0,
         "summary": "Home 2W 1D 2L in last 5 meetings"
       },
-      "home_league_position": 11,
-      "away_league_position": 4,
+      "home_league_position": 9,
+      "away_league_position": 3,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -521,21 +521,21 @@
       "is_strong_fade": false,
       "home_team_form": {
         "current_season_pts": 17,
-        "current_season_games": 12,
+        "current_season_games": 13,
         "pts_last5": 7,
-        "gf_last5": 5,
+        "gf_last5": 6,
         "ga_last5": 8,
         "wins_last5": 2,
-        "form_string": "L W W L D"
+        "form_string": "W W L D L"
       },
       "away_team_form": {
-        "current_season_pts": 11,
-        "current_season_games": 12,
-        "pts_last5": 6,
+        "current_season_pts": 12,
+        "current_season_games": 13,
+        "pts_last5": 4,
         "gf_last5": 5,
-        "ga_last5": 5,
-        "wins_last5": 1,
-        "form_string": "W D D D L"
+        "ga_last5": 6,
+        "wins_last5": 0,
+        "form_string": "D D D L D"
       },
       "home_team_home_form": {
         "pts_last5": 8,
@@ -547,9 +547,9 @@
       "away_team_away_form": {
         "pts_last5": 6,
         "wins_last5": 1,
-        "gf_last5": 4,
-        "ga_last5": 4,
-        "form_string": "D L W D D"
+        "gf_last5": 5,
+        "ga_last5": 5,
+        "form_string": "L W D D D"
       },
       "h2h": {
         "home_wins": 3,
@@ -558,8 +558,8 @@
         "home_gf_avg": 1.5,
         "summary": "Home 3W 2D 0L in last 5 meetings"
       },
-      "home_league_position": 10,
-      "away_league_position": 17,
+      "home_league_position": 13,
+      "away_league_position": 16,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -581,21 +581,21 @@
       "is_strong_fade": false,
       "home_team_form": {
         "current_season_pts": 20,
-        "current_season_games": 12,
-        "pts_last5": 10,
+        "current_season_games": 13,
+        "pts_last5": 9,
         "gf_last5": 8,
-        "ga_last5": 3,
+        "ga_last5": 5,
         "wins_last5": 3,
-        "form_string": "D L W W W"
+        "form_string": "L W W W L"
       },
       "away_team_form": {
         "current_season_pts": 12,
-        "current_season_games": 12,
-        "pts_last5": 3,
-        "gf_last5": 6,
-        "ga_last5": 9,
+        "current_season_games": 13,
+        "pts_last5": 2,
+        "gf_last5": 5,
+        "ga_last5": 10,
         "wins_last5": 0,
-        "form_string": "D D L L D"
+        "form_string": "D L L D L"
       },
       "home_team_home_form": {
         "pts_last5": 11,
@@ -605,11 +605,11 @@
         "form_string": "W D D W W"
       },
       "away_team_away_form": {
-        "pts_last5": 4,
-        "wins_last5": 1,
-        "gf_last5": 7,
+        "pts_last5": 1,
+        "wins_last5": 0,
+        "gf_last5": 4,
         "ga_last5": 10,
-        "form_string": "W L L D L"
+        "form_string": "L L D L L"
       },
       "h2h": {
         "home_wins": 4,
@@ -619,7 +619,7 @@
         "summary": "Home 4W 0D 1L in last 5 meetings"
       },
       "home_league_position": 7,
-      "away_league_position": 15,
+      "away_league_position": 17,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -641,21 +641,21 @@
       "is_strong_fade": false,
       "home_team_form": {
         "current_season_pts": 8,
-        "current_season_games": 12,
+        "current_season_games": 13,
         "pts_last5": 1,
-        "gf_last5": 4,
-        "ga_last5": 17,
+        "gf_last5": 5,
+        "ga_last5": 16,
         "wins_last5": 0,
-        "form_string": "L L D L L"
+        "form_string": "L D L L L"
       },
       "away_team_form": {
-        "current_season_pts": 12,
-        "current_season_games": 12,
-        "pts_last5": 6,
-        "gf_last5": 7,
-        "ga_last5": 10,
-        "wins_last5": 2,
-        "form_string": "L W L W L"
+        "current_season_pts": 15,
+        "current_season_games": 13,
+        "pts_last5": 9,
+        "gf_last5": 9,
+        "ga_last5": 9,
+        "wins_last5": 3,
+        "form_string": "W L W L W"
       },
       "home_team_home_form": {
         "pts_last5": 2,
@@ -679,7 +679,7 @@
         "summary": "Home 5W 0D 0L in last 5 meetings"
       },
       "home_league_position": 19,
-      "away_league_position": 16,
+      "away_league_position": 14,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -700,36 +700,36 @@
       "bet_description": "Back Away Win or Draw (X2)",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 16,
-        "current_season_games": 12,
+        "current_season_pts": 19,
+        "current_season_games": 13,
         "pts_last5": 8,
         "gf_last5": 6,
-        "ga_last5": 4,
+        "ga_last5": 5,
         "wins_last5": 2,
-        "form_string": "W L D D W"
+        "form_string": "L D D W W"
       },
       "away_team_form": {
         "current_season_pts": 9,
-        "current_season_games": 12,
-        "pts_last5": 5,
-        "gf_last5": 2,
-        "ga_last5": 5,
+        "current_season_games": 13,
+        "pts_last5": 4,
+        "gf_last5": 3,
+        "ga_last5": 7,
         "wins_last5": 1,
-        "form_string": "D L W D L"
+        "form_string": "L W D L L"
       },
       "home_team_home_form": {
-        "pts_last5": 5,
-        "wins_last5": 1,
+        "pts_last5": 7,
+        "wins_last5": 2,
         "gf_last5": 6,
-        "ga_last5": 7,
-        "form_string": "D W L L D"
+        "ga_last5": 6,
+        "form_string": "W L L D W"
       },
       "away_team_away_form": {
-        "pts_last5": 2,
+        "pts_last5": 1,
         "wins_last5": 0,
         "gf_last5": 5,
-        "ga_last5": 11,
-        "form_string": "D L L L D"
+        "ga_last5": 12,
+        "form_string": "L L L D L"
       },
       "h2h": {
         "home_wins": 0,
@@ -738,7 +738,7 @@
         "home_gf_avg": 0.5,
         "summary": "Home 0W 1D 4L in last 5 meetings"
       },
-      "home_league_position": 12,
+      "home_league_position": 10,
       "away_league_position": 18,
       "referee": null,
       "home_news": [],
@@ -760,22 +760,22 @@
       "bet_description": "Skip — too close to call",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 12,
-        "current_season_games": 12,
+        "current_season_pts": 13,
+        "current_season_games": 13,
         "pts_last5": 7,
         "gf_last5": 7,
         "ga_last5": 8,
         "wins_last5": 2,
-        "form_string": "D L W L W"
+        "form_string": "L W L W D"
       },
       "away_team_form": {
-        "current_season_pts": 22,
-        "current_season_games": 12,
-        "pts_last5": 6,
+        "current_season_pts": 23,
+        "current_season_games": 13,
+        "pts_last5": 7,
         "gf_last5": 3,
-        "ga_last5": 5,
+        "ga_last5": 3,
         "wins_last5": 2,
-        "form_string": "L W W L L"
+        "form_string": "W W L L D"
       },
       "home_team_home_form": {
         "pts_last5": 7,
@@ -785,11 +785,11 @@
         "form_string": "D L L W W"
       },
       "away_team_away_form": {
-        "pts_last5": 9,
-        "wins_last5": 3,
-        "gf_last5": 8,
+        "pts_last5": 7,
+        "wins_last5": 2,
+        "gf_last5": 3,
         "ga_last5": 4,
-        "form_string": "W W L W L"
+        "form_string": "W L W L D"
       },
       "h2h": {
         "home_wins": 1,
@@ -798,8 +798,8 @@
         "home_gf_avg": 3.5,
         "summary": "Home 1W 1D 3L in last 5 meetings"
       },
-      "home_league_position": 14,
-      "away_league_position": 3,
+      "home_league_position": 15,
+      "away_league_position": 4,
       "referee": null,
       "home_news": [],
       "away_news": []
@@ -820,36 +820,36 @@
       "bet_description": "Back Away Win or Draw (X2)",
       "is_strong_fade": false,
       "home_team_form": {
-        "current_season_pts": 18,
-        "current_season_games": 12,
-        "pts_last5": 12,
-        "gf_last5": 8,
-        "ga_last5": 1,
-        "wins_last5": 4,
-        "form_string": "W W L W W"
+        "current_season_pts": 19,
+        "current_season_games": 13,
+        "pts_last5": 10,
+        "gf_last5": 7,
+        "ga_last5": 2,
+        "wins_last5": 3,
+        "form_string": "W L W W D"
       },
       "away_team_form": {
-        "current_season_pts": 29,
-        "current_season_games": 12,
-        "pts_last5": 11,
-        "gf_last5": 8,
-        "ga_last5": 4,
-        "wins_last5": 3,
-        "form_string": "W W W D D"
+        "current_season_pts": 30,
+        "current_season_games": 13,
+        "pts_last5": 9,
+        "gf_last5": 7,
+        "ga_last5": 5,
+        "wins_last5": 2,
+        "form_string": "W W D D D"
       },
       "home_team_home_form": {
         "pts_last5": 10,
         "wins_last5": 3,
-        "gf_last5": 9,
-        "ga_last5": 4,
-        "form_string": "D L W W W"
+        "gf_last5": 10,
+        "ga_last5": 5,
+        "form_string": "L W W W D"
       },
       "away_team_away_form": {
-        "pts_last5": 10,
-        "wins_last5": 3,
-        "gf_last5": 6,
-        "ga_last5": 5,
-        "form_string": "W L W W D"
+        "pts_last5": 8,
+        "wins_last5": 2,
+        "gf_last5": 5,
+        "ga_last5": 6,
+        "form_string": "L W W D D"
       },
       "h2h": {
         "home_wins": 0,
