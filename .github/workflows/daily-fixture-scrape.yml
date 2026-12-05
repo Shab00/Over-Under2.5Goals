@@ -25,16 +25,19 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Scrape fixtures
+      - name: Scrape fixtures and build upcoming features
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-        run: python3 jobs/scrape_matches.py
+        run: |
+          python3 jobs/scrape_matches.py
+          python3 jobs/build_upcoming_features.py
 
       - name: Commit updated fixtures
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/processed/updated_fixtures_with_odds.csv
+          git add data/processed/premier_league_2025_26_upcoming_with_teams_and_date.csv || true
           if git diff --staged --quiet; then
             echo "No fixture changes."
           else
