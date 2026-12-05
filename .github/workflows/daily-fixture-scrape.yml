@@ -40,3 +40,4 @@ jobs:
           else
             git commit -m "Daily fixture scrape [skip ci]"
             git push
+          fi
