@@ -1,0 +1,42 @@
+name: Daily Fixture Scrape
+
+on:
+  schedule:
+    - cron: '0 7 * * *'   # 07:00 UTC every morning
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system dependencies
+        run: sudo apt-get install -y libxml2-dev libxslt1-dev
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape fixtures
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python3 jobs/scrape_matches.py
+
+      - name: Commit updated fixtures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed/updated_fixtures_with_odds.csv
+          if git diff --staged --quiet; then
+            echo "No fixture changes."
+          else
+            git commit -m "Daily fixture scrape [skip ci]"
+            git push
