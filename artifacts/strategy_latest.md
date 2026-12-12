@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-11
+# EPL AI Pundit Strategy - 2026-12-12
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Ipswich Town is the standout value bet this week, with a good chance to secure points against Newcastle. Arsenal's fixture against Bournemouth is also intriguing with both teams seeing fluctuating form.
+This gameweek features a couple of intriguing double chance bets, particularly Brighton against Everton and Liverpool facing Leeds. Keep an eye on Ipswich Town, who are set to take on Newcastle and have been struggling but might find some momentum at home.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Across the fixtures, Sunderland vs Nott'm Forest presents a double chance to back the away side, considering Sunderland's struggles at home. Brighton against Everton is another match where backing the away team could pay off, given both teams' inconsistent performances. Meanwhile, the match between Coventry City and Aston Villa is too close to call, with both teams showing mixed form and no significant news to sway the outcome. The model is currently HOT over its last 124 confident predictions.
+Brighton vs Everton is a double chance bet worth considering, as Brighton's home form is solid, while Everton's away struggles continue. Meanwhile, Arsenal hosting Bournemouth is another double chance opportunity, with the model indicating low confidence in a home win. For those looking to avoid, matches like Coventry against Aston Villa and Crystal Palace vs Man United are too close to call given both teams' inconsistent form lately. The model remains HOT, so trust the signals this week.
 
 ## Value Bets (EDGE)
 
