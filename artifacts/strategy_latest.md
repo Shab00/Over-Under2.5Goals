@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-12
+# EPL AI Pundit Strategy - 2026-12-13
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features a couple of intriguing double chance bets, particularly Brighton against Everton and Liverpool facing Leeds. Keep an eye on Ipswich Town, who are set to take on Newcastle and have been struggling but might find some momentum at home.
+In this gameweek, Hull City hosting Tottenham presents a notable double chance opportunity, as both teams are closely matched. Crystal Palace against Manchester United is another fixture where the away side appears to have the edge despite their struggles.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Brighton vs Everton is a double chance bet worth considering, as Brighton's home form is solid, while Everton's away struggles continue. Meanwhile, Arsenal hosting Bournemouth is another double chance opportunity, with the model indicating low confidence in a home win. For those looking to avoid, matches like Coventry against Aston Villa and Crystal Palace vs Man United are too close to call given both teams' inconsistent form lately. The model remains HOT, so trust the signals this week.
+Starting with strong fades, Crystal Palace is in dire form and struggles to secure points, making backing Manchester United a wise choice. In double chance bets, Hull City against Tottenham offers value; despite Hull's decent home form, Tottenham's away performance indicates they can at least draw. The model is HOT and in strong form, making these signals trustworthy this week.
 
 ## Value Bets (EDGE)
 
