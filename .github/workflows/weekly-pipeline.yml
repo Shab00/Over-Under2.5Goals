@@ -1,25 +1,19 @@
 name: Weekly Pipeline
 
 permissions:
-  contents: write 
+  contents: write
 
 on:
   schedule:
-    # Summer BST (UTC+1)
-    - cron: '30 10 * * *'   # 11:30 BST → 1hr before 12:30
-    - cron: '0 12 * * *'    # 13:00 BST → 1hr before 14:00
-    - cron: '0 13 * * *'    # 14:00 BST → 1hr before 15:00
-    - cron: '30 15 * * *'   # 16:30 BST → 1hr before 17:30
-    - cron: '0 18 * * *'    # 19:00 BST → 1hr before 20:00
-    - cron: '30 17 * * *'   # 18:30 BST → 1hr before 19:30
-    # Winter GMT (UTC+0)
-    - cron: '30 11 * * *'   # 11:30 GMT → 1hr before 12:30
-    - cron: '0 13 * * *'    # 13:00 GMT → 1hr before 14:00
-    - cron: '0 14 * * *'    # 14:00 GMT → 1hr before 15:00
-    - cron: '30 16 * * *'   # 16:30 GMT → 1hr before 17:30
-    - cron: '0 19 * * *'    # 19:00 GMT → 1hr before 20:00
-    - cron: '30 18 * * *'   # 18:30 GMT → 1hr before 19:30
+    # Runs every 15 minutes. The gate script decides whether a match is
+    # close enough to kick off; most runs skip in about a minute.
+    - cron: '*/15 * * * *'
   workflow_dispatch:
+
+# Never run two pipelines at once (avoids duplicate Telegram sends and push clashes)
+concurrency:
+  group: weekly-pipeline
+  cancel-in-progress: false
 
 jobs:
   run-pipeline:
@@ -28,7 +22,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          persist-credentials: true 
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -41,7 +35,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Check for matches within the next hour
+      - name: Check for matches 45-75 minutes from kick-off
         id: check
         run: python jobs/check_upcoming_matches.py
 
@@ -52,7 +46,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          DAGSHUB_TOKEN: ${{ secrets.DAGSHUB_TOKEN  }}
+          DAGSHUB_TOKEN: ${{ secrets.DAGSHUB_TOKEN }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: bash jobs/run_weekly_pipeline.sh
 
@@ -88,5 +82,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update snapshot, results, and model accuracy [skip ci]"
+            git pull --rebase
             git push
           fi
