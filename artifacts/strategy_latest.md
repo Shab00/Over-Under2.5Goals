@@ -1,17 +1,17 @@
-# EPL AI Pundit Strategy - 2026-12-13
+# EPL AI Pundit Strategy - 2026-12-15
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-In this gameweek, Hull City hosting Tottenham presents a notable double chance opportunity, as both teams are closely matched. Crystal Palace against Manchester United is another fixture where the away side appears to have the edge despite their struggles.
+This week, Bournemouth against Coventry City offers standout value as a solid home bet. Arsenal's clash with Manchester United is a notable double chance situation, given both teams' recent struggles. Meanwhile, Leeds against Fulham is too close to call, warranting a cautious approach.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Starting with strong fades, Crystal Palace is in dire form and struggles to secure points, making backing Manchester United a wise choice. In double chance bets, Hull City against Tottenham offers value; despite Hull's decent home form, Tottenham's away performance indicates they can at least draw. The model is HOT and in strong form, making these signals trustworthy this week.
+In the strong fades, Arsenal facing Manchester United looks more favorable for the away side, with both teams struggling to find form. For double chances, Sunderland against Crystal Palace is intriguing, as both sides have had their issues, but backing the away side seems wise. Finally, Leeds against Fulham is too close to call, as both sides have shown inconsistency lately. The model's current mixed form suggests caution in some selections.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
 
 ## Model Form
-Model is HOT — 62.1% accuracy over last 124 confident predictions. EDGE profit: -1.26 units.
+Model is MIXED — 61.2% accuracy over last 134 confident predictions. EDGE profit: -1.26 units.

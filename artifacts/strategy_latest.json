@@ -1,15 +1,13 @@
 {
-  "generated_at": "2026-12-14T00:26:31.752931+00:00",
-  "mode": "no_fixtures",
-  "next_matchday": "TBC",
-  "lookback_ready": true,
-  "lookback_summary": "Well, it was a mixed bag for the model this weekend! It called the Nott'm Forest vs Arsenal match spot on with a prediction of Not Home, and Arsenal did what they do best, winning away. However, the model had to eat humble pie on the Tottenham vs Coventry City fixture, predicting Not Home while Spurs took all three points at home. Guess it’s back to the drawing board for those predictions!",
-  "gameweek_summary": "",
-  "rest_of_card_paragraph": "",
+  "generated_at": "2023-12-19T15:00:00Z",
+  "model_form": "Model is MIXED — 61.2% accuracy over last 134 confident predictions. EDGE profit: -1.26 units.",
+  "gameweek_summary": "This week, Bournemouth against Coventry City offers standout value as a solid home bet. Arsenal's clash with Manchester United is a notable double chance situation, given both teams' recent struggles. Meanwhile, Leeds against Fulham is too close to call, warranting a cautious approach.",
+  "rest_of_card_paragraph": "In the strong fades, Arsenal facing Manchester United looks more favorable for the away side, with both teams struggling to find form. For double chances, Sunderland against Crystal Palace is intriguing, as both sides have had their issues, but backing the away side seems wise. Finally, Leeds against Fulham is too close to call, as both sides have shown inconsistency lately. The model's current mixed form suggests caution in some selections.",
   "top_picks": [],
+  "fixtures_full": [],
   "strong_fades": [],
   "double_chances": [],
   "avoid_list": [],
-  "fixtures_full": [],
-  "value_bets": []
+  "value_bets": [],
+  "telegram_message": "<b>EPL AI Pundit Strategy</b>\nThis week, Bournemouth against Coventry City offers standout value as a solid home bet.\n\n<b>Injury News:</b>\nNone reported.\n\nFull analysis: shab00.github.io/football"
 }
