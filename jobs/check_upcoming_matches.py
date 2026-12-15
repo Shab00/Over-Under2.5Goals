@@ -7,8 +7,8 @@ import pandas as pd
 
 FIXTURES_FILE = Path("data/processed/updated_fixtures_with_odds.csv")
 
-# Run the pipeline when a kick-off is between 45 and 75 minutes away.
-# The workflow polls every 15 minutes, so a dropped tick is covered by the next.
+# Run the pipeline when a kick-off is between 45 and 75 minutes away
+# (start inclusive, end exclusive, so a 15-minute poll hits each game twice).
 WINDOW_START_MIN = 45
 WINDOW_END_MIN = 75
 
@@ -63,7 +63,7 @@ def main():
         except Exception:
             continue
 
-        if window_start <= kickoff_utc <= window_end:
+        if window_start <= kickoff_utc < window_end:
             print(
                 f"[check] Match imminent: {row.get('HomeTeam','?')} vs "
                 f"{row.get('AwayTeam','?')} at {kickoff_utc} "
