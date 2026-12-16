@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T18:50:50.155942+00:00",
+  "scraped_at": "2026-12-16T04:02:12.223725+00:00",
   "fixtures": [
     {
       "home_team": "man city",
@@ -16140,6 +16140,24 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
           "first_seen": "2026-12-15T18:50:50.155942+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Andoni Iraola provides triple Liverpool injury update ahead of Bournemouth clash",
+          "source": "",
+          "time_ago": "8h",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Liverpool Injury Blow Confirmed as Virgil van Dijk and Ryan Gravenberch Miss Bournemouth Cup Clash",
+          "source": "",
+          "time_ago": "21:50",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
         }
       ],
       "away_news": [
@@ -16313,6 +16331,24 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
           "first_seen": "2026-12-15T18:50:50.155942+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Tottenham told ‘impact’ Xavi Simons will have after De Zerbi update on injured star",
+          "source": "",
+          "time_ago": "21:56",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Will Jan Paul van Hecke and Sandro Tonali be fit for Liverpool clash? Roberto De Zerbi answers",
+          "source": "",
+          "time_ago": "20:33",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -16484,7 +16520,17 @@
           "is_injury_concern": false
         }
       ],
-      "away_news": []
+      "away_news": [
+        {
+          "headline": "Crystal Palace vs sunderland preview: Prediction, probable lineups, tactics, Team News & key stats",
+          "source": "",
+          "time_ago": "8h",
+          "team": "crystal palace",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Crystal+Palace/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        }
+      ]
     },
     {
       "home_team": "arsenal",
@@ -16561,6 +16607,15 @@
           "team": "arsenal",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
           "first_seen": "2026-12-15T18:50:50.155942+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Arsenal Injury List: Bukayo Saka, Martin Zubimendi",
+          "source": "",
+          "time_ago": "19:09",
+          "team": "arsenal",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
           "is_injury_concern": false
         }
       ],
@@ -16780,6 +16835,24 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
           "first_seen": "2026-12-15T18:50:50.155942+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Manchester United injury updates: Matheus Cunha, Matthijs De Ligt, Lisandro Martinez",
+          "source": "",
+          "time_ago": "10h",
+          "team": "man united",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Man Utd told they’re one injury away from relegation – ‘That’s them done’",
+          "source": "",
+          "time_ago": "22:57",
+          "team": "man united",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -16876,6 +16949,33 @@
           "team": "chelsea",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
           "first_seen": "2026-12-15T18:50:50.155942+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Chelsea face Danny Welbeck dilemma ahead of January transfer window",
+          "source": "",
+          "time_ago": "10h",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Chelsea could be forced to make unplanned January striker signing by double injury",
+          "source": "",
+          "time_ago": "8h",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Chelsea Injury Updates: Emmanuel Emegha, Moises Caicedo, Joao Pedro, Jorrel Hato",
+          "source": "",
+          "time_ago": "20:51",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-16T04:02:12.223725+00:00",
           "is_injury_concern": false
         }
       ],
@@ -17440,6 +17540,15 @@
       "team": "Premier League",
       "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Injuries+and+Suspensions",
       "first_seen": "2026-12-14T00:25:44.447119+00:00",
+      "is_injury_concern": false
+    },
+    {
+      "headline": "Crystal Palace vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+      "source": "",
+      "time_ago": "19:47",
+      "team": "Premier League",
+      "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Injuries+and+Suspensions",
+      "first_seen": "2026-12-16T04:02:12.223725+00:00",
       "is_injury_concern": false
     }
   ]
