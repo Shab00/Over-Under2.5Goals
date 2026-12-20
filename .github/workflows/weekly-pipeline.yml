@@ -5,12 +5,9 @@ permissions:
 
 on:
   schedule:
-    # Runs every 15 minutes. The gate script decides whether a match is
-    # close enough to kick off; most runs skip in about a minute.
     - cron: '*/15 * * * *'
   workflow_dispatch:
 
-# Never run two pipelines at once (avoids duplicate Telegram sends and push clashes)
 concurrency:
   group: weekly-pipeline
   cancel-in-progress: false
@@ -80,8 +77,21 @@ jobs:
           git add artifacts/strategy_archive/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes to commit."
-          else
-            git commit -m "Update snapshot, results, and model accuracy [skip ci]"
-            git pull --rebase
-            git push
+            exit 0
           fi
+          git commit -m "Update snapshot, results, and model accuracy [skip ci]"
+          # Discard leftover working-tree changes the pipeline made but we don't
+          # commit; they would otherwise block the rebase.
+          git reset --hard HEAD
+          # Other workflows also push to main, so rebase and retry. -X theirs
+          # keeps this run's version of any file both sides touched.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+              echo "Pushed on attempt $i"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "Push failed after 3 attempts"
+          exit 1
