@@ -2,22 +2,17 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Brighton looks solid at home against Ipswich, making them a standout value bet this gameweek. Arsenal's battle against Manchester United is intriguing, but the model has flagged this match as too close to call given both teams' recent form.
+This week, Arsenal are up against Manchester United, but it's a tricky one as both teams have shown mixed form recently. Chelsea's matchup against Aston Villa is also close, making it a compelling watch.
 
 ## Top Picks
-### Brighton vs Ipswich Town - Home (Medium)
-FADE | Prob: 60% | Odds: 1.29 | Value: -17.0%
-> Brighton has been strong at home and faces an Ipswich side that's struggling, making this a solid choice. Their recent home form showcases a powerful attack which should overwhelm the visitors.
-**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
-
 
 ## Pundit's View on the Rest of the Card
-For double chances, Sunderland hosting Crystal Palace is interesting as both teams are in similar predicaments, so backing the away side or a draw is prudent. Finally, Arsenal versus Manchester United is a skip—both teams are in poor form, making it too close to call. The model is currently MIXED over its last 134 confident predictions.
+In the Arsenal vs Manchester United clash, the model sees it as too close to call, with Arsenal struggling to maintain form and United in dire straits near the bottom. Over at Chelsea, the double chance bet against Aston Villa looks attractive, especially with Villa demonstrating decent away form while Chelsea have faltered at home. The model's recent performance has been mixed, suggesting caution but also highlighting some intriguing opportunities.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Arsenal vs Man United** - Arsenal and Manchester United both come into this match with inconsistent form, making it a tough one to call. Given the stakes and their recent performances, it's best to avoid betting here.
+- **Arsenal vs Man United** - This matchup is a tough call as both Arsenal and Manchester United are in fluctuating form. Arsenal's current league position may suggest dominance, but their recent draws put them in a precarious spot against a desperate United side.
 
 ## Model Form
 Model is MIXED — 61.2% accuracy over last 134 confident predictions. EDGE profit: -1.26 units.
