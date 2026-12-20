@@ -2,18 +2,22 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This weekend, keep an eye on the double chance bet for Nott'm Forest against Everton, given their shaky home form. Arsenal's struggles against Manchester United also stand out, as they look to maintain their top spot despite inconsistent performances.
+Brighton looks solid at home against Ipswich, making them a standout value bet this gameweek. Arsenal's battle against Manchester United is intriguing, but the model has flagged this match as too close to call given both teams' recent form.
 
 ## Top Picks
+### Brighton vs Ipswich Town - Home (Medium)
+FADE | Prob: 60% | Odds: 1.29 | Value: -17.0%
+> Brighton has been strong at home and faces an Ipswich side that's struggling, making this a solid choice. Their recent home form showcases a powerful attack which should overwhelm the visitors.
+**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
+
 
 ## Pundit's View on the Rest of the Card
-Brighton against Ipswich is a tough call, with the model suggesting a low win probability for the home side, making it a skip. In the double chance fixtures, backing Nott'm Forest against Everton seems wise, as both teams are struggling, but Forest has the slight edge at home. Similarly, Sunderland versus Crystal Palace offers a chance to back the away side for a win or draw, considering Palace's recent form. Arsenal versus Manchester United is another tough fixture to call, making it wise to skip this one too. The model is currently mixed, so tread carefully.
+For double chances, Sunderland hosting Crystal Palace is interesting as both teams are in similar predicaments, so backing the away side or a draw is prudent. Finally, Arsenal versus Manchester United is a skip—both teams are in poor form, making it too close to call. The model is currently MIXED over its last 134 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Brighton vs Ipswich Town** - Brighton is struggling to find form at home, while Ipswich has had a rough season. This fixture is too close to call, making it best to skip.
-- **Arsenal vs Man United** - Arsenal's recent draws have raised questions, and facing a struggling Manchester United makes this fixture too tight to predict confidently. It's best to skip this one.
+- **Arsenal vs Man United** - Arsenal and Manchester United both come into this match with inconsistent form, making it a tough one to call. Given the stakes and their recent performances, it's best to avoid betting here.
 
 ## Model Form
 Model is MIXED — 61.2% accuracy over last 134 confident predictions. EDGE profit: -1.26 units.
