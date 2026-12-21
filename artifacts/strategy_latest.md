@@ -2,7 +2,7 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This week, backing Aston Villa against Chelsea looks promising given the away side's stronger recent performances. Chelsea's inconsistent form and lack of clear home advantage make for a compelling double chance bet on Villa.
+This week's standout value bet is on Chelsea vs Aston Villa, where a double chance on Aston Villa offers solid value given the home team's shaky form. The biggest mismatch remains with the ongoing performance of Chelsea, who are struggling to find their rhythm.
 
 ## Top Picks
 
