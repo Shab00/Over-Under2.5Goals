@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-22
+# EPL AI Pundit Strategy - 2026-12-23
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features some intriguing matchups, particularly with strong fades on teams like Fulham and Newcastle facing formidable opponents. Everton's clash with Sunderland offers a decent double chance bet, while Coventry seems to be in real trouble against a top-tier Chelsea side, making for an interesting betting landscape.
+This gameweek presents a standout opportunity with the match between Aston Villa and Leeds, where the model indicates a strong fade on the home side. Expect significant challenges for teams like Fulham and Tottenham, who are also under pressure against their opponents.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Starting with strong fades, Aston Villa against Leeds looks like a mismatch, as Villa's form has dipped significantly. Similarly, Fulham hosting Brighton and Tottenham facing Bournemouth are strong fades given respective form struggles. For double chances, Everton versus Sunderland is pivotal; backing the away side to either win or draw offers value considering both teams are in precarious positions. Ipswich Town against Brentford is another double chance to consider. The model is currently in a MIXED state, suggesting caution in betting strategy.
+In the strong fade category, Aston Villa and Fulham are both in tough spots against Leeds and Brighton respectively, with Villa's home form not enough to offset Leeds' recent resurgence. For double chances, look at Everton hosting Sunderland, where both sides are struggling but Sunderland has shown enough resilience to warrant backing. Ipswich Town versus Brentford also presents a double chance scenario, as Ipswich's home form hasn't inspired confidence. The model is currently MIXED over its last 143 confident predictions.
 
 ## Value Bets (EDGE)
 
