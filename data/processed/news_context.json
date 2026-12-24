@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T16:03:40.538628+00:00",
+  "scraped_at": "2026-12-24T17:59:54.513758+00:00",
   "fixtures": [
     {
       "home_team": "man city",
@@ -18957,6 +18957,15 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Aston+Villa/Injuries+and+Suspensions",
           "first_seen": "2026-12-24T16:03:40.538628+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Aston Villa vs Leeds United Team News: Joao Gomes, Victor Lindelof, Ethan ampadu, Noah okafor",
+          "source": "",
+          "time_ago": "2d",
+          "team": "aston villa",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Aston+Villa/Injuries+and+Suspensions",
+          "first_seen": "2026-12-24T17:59:54.513758+00:00",
+          "is_injury_concern": false
         }
       ],
       "away_news": [
@@ -20019,6 +20028,15 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
           "first_seen": "2026-12-24T16:03:40.538628+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
+          "source": "",
+          "time_ago": "2d",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-24T17:59:54.513758+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -20216,6 +20234,15 @@
           "team": "man city",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+City/Injuries+and+Suspensions",
           "first_seen": "2026-12-24T16:03:40.538628+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Haaland issues fitness update amid Man City injury concern",
+          "source": "",
+          "time_ago": "17:35",
+          "team": "man city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-24T17:59:54.513758+00:00",
           "is_injury_concern": false
         }
       ]
@@ -20459,6 +20486,15 @@
           "team": "chelsea",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
           "first_seen": "2026-12-24T16:03:40.538628+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified",
+          "source": "",
+          "time_ago": "17:01",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-24T17:59:54.513758+00:00",
           "is_injury_concern": false
         }
       ]
