@@ -2,12 +2,12 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features some intriguing matchups, with strong fades like Fulham against Brighton presenting excellent opportunities for value. Leicester's injury woes could impact their chances, and Arsenal's away trip looks to be a significant mismatch against Crystal Palace.
+Everton against Sunderland presents a standout double chance opportunity this gameweek, reflecting both teams' struggles for consistency. Meanwhile, the match between Crystal Palace and Arsenal hints at a significant mismatch, with Arsenal's strong form facing a struggling Palace side.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Starting with strong fades, both Aston Villa hosting Leeds and Tottenham against Bournemouth are clear signals to back the away wins. In the double chance category, Everton versus Sunderland is a match to consider backing the away side or draw, given both teams' inconsistent form. Meanwhile, Ipswich Town against Brentford presents a similar situation. The model has shown mixed results lately, which adds caution to your betting strategy.
+Aston Villa faces a strong fade against Leeds, as their win probability is alarmingly low, suggesting backing Leeds for the win is the play here. In the double chance market, Everton versus Sunderland offers a chance to back the away side or a draw, given both teams' lack of form. Fulham against Brighton is another strong fade, with Fulham struggling at home while Brighton sits comfortably in the table. The model is currently in mixed form, so approach with caution.
 
 ## Value Bets (EDGE)
 
