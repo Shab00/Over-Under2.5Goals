@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-24
+# EPL AI Pundit Strategy - 2026-12-25
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Everton against Sunderland presents a standout double chance opportunity this gameweek, reflecting both teams' struggles for consistency. Meanwhile, the match between Crystal Palace and Arsenal hints at a significant mismatch, with Arsenal's strong form facing a struggling Palace side.
+This gameweek showcases some critical matchups where the standout value bet is backing away wins in the strong fades. Notably, Crystal Palace faces a daunting challenge against an Arsenal side in great form. Expect a tough outing for teams like Fulham and Tottenham, both struggling against higher-ranked opponents.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Aston Villa faces a strong fade against Leeds, as their win probability is alarmingly low, suggesting backing Leeds for the win is the play here. In the double chance market, Everton versus Sunderland offers a chance to back the away side or a draw, given both teams' lack of form. Fulham against Brighton is another strong fade, with Fulham struggling at home while Brighton sits comfortably in the table. The model is currently in mixed form, so approach with caution.
+Starting with the strong fades, Aston Villa and Fulham are in deep trouble against Leeds and Brighton respectively, as both the home sides have shown poor form recently. For double chance bets, look at Everton against Sunderland, who are closely matched but the home side has lacked consistency. Ipswich Town's meeting with Brentford also warrants a double chance approach, given the home side's struggles.
 
 ## Value Bets (EDGE)
 
