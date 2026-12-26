@@ -2,14 +2,24 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features a standout double chance bet on Ipswich Town against Brentford, who are struggling despite their higher league position. The biggest mismatch remains Hull City hosting Liverpool, where the home side looks outclassed.
+Everton looks like the standout value bet against Sunderland, given their significant home advantage. Meanwhile, keep an eye on the double chance for Fulham against Brighton; they're in desperate need of points and could pull off a surprise.
 
 ## Top Picks
+### Everton vs Sunderland - Home (Medium)
+EDGE | Prob: 69% | Odds: 1.85 | Value: +15.2%
+> Everton has a strong home advantage and faces a struggling Sunderland side. With recent form showing some inconsistency, this is a great spot to back the Toffees to secure the win.
+**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
+
 
 ## Pundit's View on the Rest of the Card
-Starting with the strong fades, Tottenham and Hull City both find themselves in tough spots against Bournemouth and Liverpool respectively, making backing the away teams a sensible choice. For those considering double chances, Ipswich against Brentford is intriguing, as Ipswich has struggled but could pull off a draw or a surprise win. Fulham hosting Brighton also fits the double chance bill, with Brighton's superior form making it a tricky match for Fulham. As for Everton vs Sunderland, the odds are too close to call, so it's best to skip that fixture altogether. Overall, the model is in a mixed state, so caution is advised.
+Starting with strong fades, Tottenham's struggles at home against Bournemouth open the door for an away win. Hull City faces a tough challenge against Liverpool, which also points towards a strong fade. For double chances, Fulham hosting Brighton presents a chance to back the away win or draw, while Ipswich Town against Brentford holds similar potential. The model’s recent performance has been MIXED, highlighting the unpredictability in these matchups.
 
 ## Value Bets (EDGE)
+### Everton vs Sunderland - Home (High)
+EDGE | Prob: 0% | Odds: 0.0 | Value: +0.0%
+> Everton has a strong home advantage and faces a struggling Sunderland side. With recent form showing some inconsistency, this is a great spot to back the Toffees to secure the win.
+**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
+
 
 ## Avoid This Week
 - **Everton vs Sunderland** - This match between Everton and Sunderland is too closely matched to warrant any betting action. Both teams are struggling, making it a no-bet situation.
