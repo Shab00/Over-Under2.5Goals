@@ -2,12 +2,12 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-The standout value bet this gameweek is Newcastle against Man City, where the draw or away win offers good value. As for injuries, both Coventy and Chelsea have no fresh concerns, but it's worth noting the clash between struggling Man United and Nott'm Forest with their poor form.
+Expect a strong double chance from Hull City against Liverpool, while Coventry City face a tough challenge against Chelsea. Newcastle's home advantage against Man City is also worth noting, but they must contend with a formidable opponent.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Hull City is facing a tough task against Liverpool, making it a strong fade in favour of an away win. Newcastle hosting Man City is a double chance bet, as the home side has shown some strong form recently, making a draw or away win appealing. Crystal Palace vs Arsenal is another double chance scenario, with the home team underperforming against a confident Arsenal side. The model is currently MIXED over its last 143 confident predictions.
+Coventry City is facing a strong fade against Chelsea, given their recent struggles and poor form, while the model suggests backing Newcastle for a double chance against Man City, as they have shown resilience at home. Crystal Palace offers another double chance against Arsenal, but their current form is shaky. Hull City’s matchup against Liverpool requires a double chance approach as well, given the home side's low win probability. The model is currently MIXED, and caution is warranted across the board.
 
 ## Value Bets (EDGE)
 
