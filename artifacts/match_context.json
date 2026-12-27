@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-27T15:33:51.593471+00:00",
+  "computed_at": "2026-12-27T15:36:36.033218+00:00",
   "gameweek_start": "2026-12-25T00:00:00+00:00",
   "gameweek_end": "2026-12-28T23:59:00+00:00",
   "model_performance": {
@@ -268,11 +268,11 @@
       "home_team": "Man United",
       "away_team": "Nott'm Forest",
       "kickoff": "2026-12-27T16:30:00",
-      "prob_homewin": 0.096,
+      "prob_homewin": 0.054,
       "signal": "Not Home",
       "odds": 2.04,
       "implied_prob": 0.49,
-      "value_gap": -0.394,
+      "value_gap": -0.436,
       "edge_label": "N/A",
       "betting_category": "strong_fade",
       "confidence": "High",
