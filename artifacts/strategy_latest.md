@@ -1,13 +1,13 @@
-# EPL AI Pundit Strategy - 2026-12-26
+# EPL AI Pundit Strategy - 2026-12-27
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-For this gameweek, keep an eye on the double chance bets, particularly Newcastle against Man City, which offers interesting value despite the home team's struggles. Also, look out for the match between Crystal Palace and Arsenal, where the home side is struggling significantly.
+Man United are in dire straits, facing a tough match against Nott'm Forest, who are not in great form either. The standout bet is backing Chelsea to get something against Coventry, as their away form should see them through despite recent struggles.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-Newcastle hosting Man City presents an intriguing double chance bet, as Newcastle's home form has been inconsistent, but they may surprise against a strong City side. Similarly, Coventry against Chelsea is another double chance option, with Coventry's recent form being shaky, yet they have the potential to hold off Chelsea. The model's mixed form suggests caution in these fixtures.
+In a tough spot, Man United are struggling massively and should be faded against Nott'm Forest, who can capitalize on United's woes. For those considering double chances, Coventry against Chelsea looks promising; Chelsea's strong away form should keep them competitive, while Coventry's home form has been shaky. Crystal Palace hosting Arsenal presents another double chance opportunity, but Palace's poor league position and Arsenal’s current dominance make this a risky bet. The model is MIXED, so tread carefully with these options.
 
 ## Value Bets (EDGE)
 
