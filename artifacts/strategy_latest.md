@@ -2,12 +2,12 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-The standout value bet this week is on Arsenal, who are in fantastic form and face a struggling Crystal Palace side. Additionally, Manchester United's dire situation continues with their low win probability against Nottingham Forest, making it a strong fade opportunity.
+The standout value bet this gameweek comes from the strong fades, particularly in the Manchester fixture. With no significant injuries to report, the home team is struggling and should be targeted for an away win.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-In the strong fade category, Manchester United are in a dire state, having only managed three points in their last five matches, which sets the stage for Nottingham Forest to claim a win. Meanwhile, Crystal Palace face Arsenal; despite their recent draw-heavy form, Arsenal's quality should see them through, making a fade on Palace a wise choice. Both fixtures showcase teams in contrasting form, and the model is currently mixed, so trust the signals carefully.
+In the Manchester match, it's a strong fade as United are bottom of the table and in dire form, while Nottingham Forest provides a solid away performance. Meanwhile, Crystal Palace faces Arsenal, where backing the away team is the way to go given Palace's poor record against them. The model is in MIXED form, so these signals should be observed carefully.
 
 ## Value Bets (EDGE)
 

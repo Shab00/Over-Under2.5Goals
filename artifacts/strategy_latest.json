@@ -1,8 +1,8 @@
 {
-  "generated_at": "2023-12-27T12:00:00",
+  "generated_at": "2026-12-27T14:00:00",
   "model_form": "Model is MIXED — 60.1% accuracy over last 143 confident predictions. EDGE profit: -2.07 units.",
-  "gameweek_summary": "The standout value bet this week is on Arsenal, who are in fantastic form and face a struggling Crystal Palace side. Additionally, Manchester United's dire situation continues with their low win probability against Nottingham Forest, making it a strong fade opportunity.",
-  "rest_of_card_paragraph": "In the strong fade category, Manchester United are in a dire state, having only managed three points in their last five matches, which sets the stage for Nottingham Forest to claim a win. Meanwhile, Crystal Palace face Arsenal; despite their recent draw-heavy form, Arsenal's quality should see them through, making a fade on Palace a wise choice. Both fixtures showcase teams in contrasting form, and the model is currently mixed, so trust the signals carefully.",
+  "gameweek_summary": "The standout value bet this gameweek comes from the strong fades, particularly in the Manchester fixture. With no significant injuries to report, the home team is struggling and should be targeted for an away win.",
+  "rest_of_card_paragraph": "In the Manchester match, it's a strong fade as United are bottom of the table and in dire form, while Nottingham Forest provides a solid away performance. Meanwhile, Crystal Palace faces Arsenal, where backing the away team is the way to go given Palace's poor record against them. The model is in MIXED form, so these signals should be observed carefully.",
   "top_picks": [],
   "fixtures_full": [
     {
@@ -15,7 +15,7 @@
       "prob_homewin": 0.054,
       "odds": 2.04,
       "value_gap": -0.4362,
-      "pundit_take": "Manchester United are in a complete tailspin, sitting rock bottom of the league with just three points from their last five games. Nott'm Forest, on the other hand, have shown resilience with a solid away record, making them the clear choice here.",
+      "pundit_take": "Manchester United's struggles continue as they sit at the bottom of the table with dismal home form, making them ripe for an away win against Nottingham Forest, who have shown resilience recently. Backing Forest here is a smart move given the current dynamics.",
       "bet_type": "Back Away Win",
       "stake_advice": "Small",
       "pundit_action": "Strong Fade — Back Away Win",
@@ -35,7 +35,7 @@
       "prob_homewin": 0.141,
       "odds": 8.67,
       "value_gap": 0.0257,
-      "pundit_take": "Crystal Palace's form has been underwhelming, particularly against a top-tier side like Arsenal who are riding high on confidence. The Gunners should dominate this matchup, making Palace a strong fade.",
+      "pundit_take": "Crystal Palace's poor record against Arsenal, combined with their weak current form, makes them vulnerable. Arsenal, on the other hand, is flying high and should comfortably secure the points on the road.",
       "bet_type": "Back Away Win",
       "stake_advice": "Small",
       "pundit_action": "Strong Fade — Back Away Win",
@@ -57,7 +57,7 @@
       "prob_homewin": 0.054,
       "odds": 2.04,
       "value_gap": -0.4362,
-      "pundit_take": "Manchester United are in a complete tailspin, sitting rock bottom of the league with just three points from their last five games. Nott'm Forest, on the other hand, have shown resilience with a solid away record, making them the clear choice here.",
+      "pundit_take": "Manchester United's struggles continue as they sit at the bottom of the table with dismal home form, making them ripe for an away win against Nottingham Forest, who have shown resilience recently. Backing Forest here is a smart move given the current dynamics.",
       "bet_type": "Back Away Win",
       "stake_advice": "Small",
       "pundit_action": "Strong Fade — Back Away Win",
@@ -77,7 +77,7 @@
       "prob_homewin": 0.141,
       "odds": 8.67,
       "value_gap": 0.0257,
-      "pundit_take": "Crystal Palace's form has been underwhelming, particularly against a top-tier side like Arsenal who are riding high on confidence. The Gunners should dominate this matchup, making Palace a strong fade.",
+      "pundit_take": "Crystal Palace's poor record against Arsenal, combined with their weak current form, makes them vulnerable. Arsenal, on the other hand, is flying high and should comfortably secure the points on the road.",
       "bet_type": "Back Away Win",
       "stake_advice": "Small",
       "pundit_action": "Strong Fade — Back Away Win",
@@ -91,5 +91,5 @@
   "double_chances": [],
   "avoid_list": [],
   "value_bets": [],
-  "telegram_message": "<b>EPL AI Pundit Strategy</b>\nThe standout value bet this week is on Arsenal, who are in fantastic form and face a struggling Crystal Palace side.\n\n<b>Strong Fades:</b>\n<b>Man United vs Nott'm Forest</b> — Strong Fade — Back Away Win\n<b>Crystal Palace vs Arsenal</b> — Strong Fade — Back Away Win\n\n<b>Injury News:</b>\nNone reported.\n\nFull analysis: shab00.github.io/football"
+  "telegram_message": "<b>EPL AI Pundit Strategy</b>\nThe standout value bet this gameweek comes from the strong fades, particularly in the Manchester fixture.\n\n<b>Strong Fades:</b>\n<b>Man United vs Nott'm Forest</b> — Strong Fade — Back Away Win\n<b>Crystal Palace vs Arsenal</b> — Strong Fade — Back Away Win\n\n<b>Injury News:</b>\nNone reported.\n\nFull analysis: shab00.github.io/football"
 }
