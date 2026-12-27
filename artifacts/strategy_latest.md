@@ -2,12 +2,9 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-The standout value bet this gameweek comes from the strong fades, particularly in the Manchester fixture. With no significant injuries to report, the home team is struggling and should be targeted for an away win.
+This gameweek features Arsenal as a standout value bet against struggling Crystal Palace. With the home side sitting in the relegation zone and Arsenal dominating the league, the away team's chances are looking solid despite the low home win probability.
 
 ## Top Picks
-
-## Pundit's View on the Rest of the Card
-In the Manchester match, it's a strong fade as United are bottom of the table and in dire form, while Nottingham Forest provides a solid away performance. Meanwhile, Crystal Palace faces Arsenal, where backing the away team is the way to go given Palace's poor record against them. The model is in MIXED form, so these signals should be observed carefully.
 
 ## Value Bets (EDGE)
 

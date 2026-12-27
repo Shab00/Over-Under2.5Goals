@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-27T15:51:22.336692+00:00",
+  "computed_at": "2026-12-27T17:48:34.971719+00:00",
   "gameweek_start": "2026-12-25T00:00:00+00:00",
   "gameweek_end": "2026-12-28T23:59:00+00:00",
   "model_performance": {
@@ -12,10 +12,10 @@
     "fade_count": 115,
     "fade_accuracy_pct": 60.9,
     "streak_label": "MIXED",
-    "streak_string": "L W W L W",
+    "streak_string": "W L W L W",
     "streak_last5": [
-      false,
       true,
+      false,
       true,
       false,
       true
@@ -265,80 +265,20 @@
   ],
   "fixtures": [
     {
-      "home_team": "Man United",
-      "away_team": "Nott'm Forest",
-      "kickoff": "2026-12-27T16:30:00",
-      "prob_homewin": 0.054,
-      "signal": "Not Home",
-      "odds": 2.04,
-      "implied_prob": 0.49,
-      "value_gap": -0.436,
-      "edge_label": "N/A",
-      "betting_category": "strong_fade",
-      "confidence": "High",
-      "double_chance_direction": "",
-      "bet_description": "Back Away Win",
-      "is_strong_fade": true,
-      "home_team_form": {
-        "current_season_pts": 11,
-        "current_season_games": 16,
-        "pts_last5": 3,
-        "gf_last5": 7,
-        "ga_last5": 12,
-        "wins_last5": 1,
-        "form_string": "L L W L L"
-      },
-      "away_team_form": {
-        "current_season_pts": 18,
-        "current_season_games": 16,
-        "pts_last5": 9,
-        "gf_last5": 8,
-        "ga_last5": 6,
-        "wins_last5": 2,
-        "form_string": "W D D D W"
-      },
-      "home_team_home_form": {
-        "pts_last5": 5,
-        "wins_last5": 1,
-        "gf_last5": 8,
-        "ga_last5": 13,
-        "form_string": "D L D L W"
-      },
-      "away_team_away_form": {
-        "pts_last5": 3,
-        "wins_last5": 0,
-        "gf_last5": 4,
-        "ga_last5": 8,
-        "form_string": "D L L D D"
-      },
-      "h2h": {
-        "home_wins": 1,
-        "away_wins": 3,
-        "draws": 1,
-        "home_gf_avg": 2.5,
-        "summary": "Home 1W 1D 3L in last 5 meetings"
-      },
-      "home_league_position": 20,
-      "away_league_position": 13,
-      "referee": null,
-      "home_news": [],
-      "away_news": []
-    },
-    {
       "home_team": "Crystal Palace",
       "away_team": "Arsenal",
       "kickoff": "2026-12-27T19:00:00",
-      "prob_homewin": 0.141,
+      "prob_homewin": 0.221,
       "signal": "Not Home",
-      "odds": 8.67,
-      "implied_prob": 0.115,
-      "value_gap": 0.026,
+      "odds": 8.15,
+      "implied_prob": 0.123,
+      "value_gap": 0.098,
       "edge_label": "N/A",
-      "betting_category": "strong_fade",
-      "confidence": "High",
-      "double_chance_direction": "",
-      "bet_description": "Back Away Win",
-      "is_strong_fade": true,
+      "betting_category": "double_chance",
+      "confidence": "Medium",
+      "double_chance_direction": "Back Away Win or Draw (X2)",
+      "bet_description": "Back Away Win or Draw (X2)",
+      "is_strong_fade": false,
       "home_team_form": {
         "current_season_pts": 12,
         "current_season_games": 16,
