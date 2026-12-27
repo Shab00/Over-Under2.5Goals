@@ -2,7 +2,7 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek features Arsenal as a standout value bet against struggling Crystal Palace. With the home side sitting in the relegation zone and Arsenal dominating the league, the away team's chances are looking solid despite the low home win probability.
+This week, Crystal Palace faces a daunting task against league leaders Arsenal. Given Palace's struggles, backing Arsenal to secure at least a draw or win seems prudent.
 
 ## Top Picks
 

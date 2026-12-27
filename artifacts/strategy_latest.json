@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-27T19:00:00",
   "model_form": "Model is MIXED — 60.1% accuracy over last 143 confident predictions. EDGE profit: -2.07 units.",
-  "gameweek_summary": "This gameweek features Arsenal as a standout value bet against struggling Crystal Palace. With the home side sitting in the relegation zone and Arsenal dominating the league, the away team's chances are looking solid despite the low home win probability.",
+  "gameweek_summary": "This week, Crystal Palace faces a daunting task against league leaders Arsenal. Given Palace's struggles, backing Arsenal to secure at least a draw or win seems prudent.",
   "rest_of_card_paragraph": "",
   "top_picks": [],
   "fixtures_full": [
@@ -12,15 +12,15 @@
       "signal": "Not Home",
       "confidence": "Medium",
       "edge_label": "N/A",
-      "prob_homewin": 0.221,
-      "odds": 8.15,
-      "value_gap": 0.0983,
-      "pundit_take": "Crystal Palace are struggling at the bottom of the table and have only managed to secure a handful of points this season. Arsenal, on the other hand, are in excellent form and should dominate this fixture, making a draw or an away win the safe bet here.",
+      "prob_homewin": 0.26,
+      "odds": 8.0,
+      "value_gap": 0.135,
+      "pundit_take": "Crystal Palace is in a precarious position, sitting in the relegation zone with a weak home form. Arsenal, on the other hand, is flying high at the top of the table and should be able to secure at least a draw. It's wise to back the away team for a comfortable outcome.",
       "bet_type": "Back Double Chance (X2)",
       "stake_advice": "Small",
       "pundit_action": "Back Double Chance (X2)",
       "betting_category": "double_chance",
-      "rag_informed": true,
+      "rag_informed": false,
       "bet_description": "Back Away Win or Draw (X2)",
       "double_chance_direction": "Back Away Win or Draw (X2)",
       "is_strong_fade": false
@@ -35,15 +35,15 @@
       "signal": "Not Home",
       "confidence": "Medium",
       "edge_label": "N/A",
-      "prob_homewin": 0.221,
-      "odds": 8.15,
-      "value_gap": 0.0983,
-      "pundit_take": "Crystal Palace are struggling at the bottom of the table and have only managed to secure a handful of points this season. Arsenal, on the other hand, are in excellent form and should dominate this fixture, making a draw or an away win the safe bet here.",
+      "prob_homewin": 0.26,
+      "odds": 8.0,
+      "value_gap": 0.135,
+      "pundit_take": "Crystal Palace is in a precarious position, sitting in the relegation zone with a weak home form. Arsenal, on the other hand, is flying high at the top of the table and should be able to secure at least a draw. It's wise to back the away team for a comfortable outcome.",
       "bet_type": "Back Double Chance (X2)",
       "stake_advice": "Small",
       "pundit_action": "Back Double Chance (X2)",
       "betting_category": "double_chance",
-      "rag_informed": true,
+      "rag_informed": false,
       "bet_description": "Back Away Win or Draw (X2)",
       "double_chance_direction": "Back Away Win or Draw (X2)",
       "is_strong_fade": false
@@ -51,5 +51,5 @@
   ],
   "avoid_list": [],
   "value_bets": [],
-  "telegram_message": "<b>EPL AI Pundit Strategy</b>\nThis gameweek features Arsenal as a standout value bet against struggling Crystal Palace.\n\n<b>Double Chance:</b>\n<b>Crystal Palace vs Arsenal</b> — Back Double Chance (X2)\n\n<b>Injury News:</b>\nNone reported.\n\nFull analysis: shab00.github.io/football"
+  "telegram_message": "<b>EPL AI Pundit Strategy</b>\nThis week, Crystal Palace faces a daunting task against league leaders Arsenal.\n\n<b>Double Chance:</b>\n<b>Crystal Palace vs Arsenal</b> — Back Double Chance (X2)\n\n<b>Injury News:</b>\nNone reported.\n\nFull analysis: shab00.github.io/football"
 }
