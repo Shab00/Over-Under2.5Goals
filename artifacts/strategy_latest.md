@@ -2,12 +2,12 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This gameweek highlights a strong fade on Crystal Palace against Arsenal, as the Gunners are in excellent form and face a struggling home side. In the double chance market, backing Nottingham Forest against Manchester United appears wise given the uncertainty surrounding United's poor home performance.
+This gameweek features strong fades with Manchester United and Crystal Palace both struggling against their opponents. Expect Arsenal to maintain their dominance, while Nottingham Forest is also set to capitalize on United's woes.
 
 ## Top Picks
 
 ## Pundit's View on the Rest of the Card
-The standout strong fade this week is Arsenal against Crystal Palace, where the Gunners are clearly dominant and the home side's form is shaky. For double chance, consider Nottingham Forest against Manchester United; Forest's away resilience gives them a solid chance of avoiding defeat or snatching an unlikely win. The model is mixed in form, but these bets are based on solid insights and match context.
+Starting with the strong fades, Manchester United's dismal form, currently sitting at the bottom of the table, suggests backing Nottingham Forest is the way to go. In the same vein, Crystal Palace has been struggling, and with Arsenal in excellent shape, expect them to come out on top. Both fixtures are too close to call for a straight bet on the home teams, so those looking for value should avoid backing the home sides. The model is currently MIXED over its last 143 confident predictions.
 
 ## Value Bets (EDGE)
 
