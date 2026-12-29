@@ -2,32 +2,32 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Arsenal are poised to secure a solid win against Ipswich Town, especially considering their dominant home form. Keep an eye on Sunderland as they face Hull City, where the edge in value suggests they could surprise despite their lower league position.
+Arsenal and Liverpool are both solid bets at home, facing struggling opposition. However, Brighton hosting Manchester United presents a significant mismatch in form and league positions, making it a prime opportunity to back the away win.
 
 ## Top Picks
 ### Arsenal vs Ipswich Town - Home (Medium)
 FADE | Prob: 59% | Odds: 1.19 | Value: -25.2%
-> Arsenal are in exceptional form at home and face an Ipswich side struggling on the road. With a solid H2H record and their current position at the top of the table, they should comfortably take all three points.
+> Arsenal are in excellent form at home and face a struggling Ipswich side that has serious defensive issues. Expect Arsenal to dominate this matchup and secure all three points with relative ease.
 **Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
 
 ### Liverpool vs Coventry City - Home (Medium)
 FADE | Prob: 64% | Odds: 1.25 | Value: -15.9%
-> Liverpool’s home form is solid, and they’re facing a Coventry side that has struggled away from home. This matchup should see Liverpool come out on top given their attacking prowess.
+> Liverpool's attacking prowess should overpower Coventry, who have been dismal on the road. Expect the home side to collect another win as they look to solidify their position in the top four.
 **Action:** Back Home (Value) | **Bet:** Back Home | **Stake:** Value Bet
 
 ### Sunderland vs Hull City - Home (Medium)
 EDGE | Prob: 58% | Odds: 2.12 | Value: +10.8%
-> Sunderland are showing signs of improvement at home, and they’ll be looking to capitalize on Hull City’s inconsistent away form. This matchup presents a great opportunity for Sunderland to secure crucial points.
+> Sunderland have shown resilience at home and carry some momentum into this fixture. Hull City could struggle defensively, making this a solid opportunity for Sunderland to grab a much-needed win.
 **Action:** Back Home (Value) | **Bet:** Back Home | **Stake:** Value Bet
 
 
 ## Pundit's View on the Rest of the Card
-In the strong fades, Brighton's clash with Manchester United is a no-brainer; United’s away form is abysmal, making Brighton a solid pick. Brentford against Crystal Palace is another tough call, leaning towards Palace who have a slight edge in form. For double chances, Nott'm Forest versus Fulham is worth considering, especially given their recent struggles. Leeds versus Everton is too close to call, so skip that fixture entirely. The model's current HOT streak indicates confidence in these insights.
+Starting with the strong fades, Brighton against Manchester United is a clear signal to back the away win as United struggles significantly. For double chance, Nott'm Forest vs Fulham is a tight call worth considering as both teams have had inconsistent form, making this a potential draw or narrow away win. Leeds vs Everton is too close to call, so skip that fixture as it's hard to predict the outcome. The model is currently HOT over its last 153 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Leeds vs Everton** - This fixture is too close to call. Leeds have shown some inconsistency lately, while Everton's away form has been poor, making it hard to predict a clear winner.
+- **Leeds vs Everton** - Leeds and Everton are both coming off mixed performances, making this a tough call. With neither team showing dominant form, it's best to skip this fixture as the outcome is too unpredictable.
 
 ## Model Form
 Model is HOT — 60.8% accuracy over last 153 confident predictions. EDGE profit: -2.07 units.
