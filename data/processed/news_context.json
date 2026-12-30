@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T16:55:37.229479+00:00",
+  "scraped_at": "2026-12-30T16:46:16.422817+00:00",
   "fixtures": [
     {
       "home_team": "man city",
@@ -22070,6 +22070,51 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "What are Bayern Munich’s options to replace the injured Harry Kane in 2027?",
+          "source": "",
+          "time_ago": "2d",
+          "team": "coventry city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Dortmund dealt blow as DFB confirms Anton suspension",
+          "source": "",
+          "time_ago": "11:59",
+          "team": "coventry city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Waldemar Anton suspension: Which games will the BVB defender miss?",
+          "source": "",
+          "time_ago": "15:15",
+          "team": "coventry city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Burnley v Lincoln confirmed XIs and Team News as Jamie Vardy left out",
+          "source": "",
+          "time_ago": "1d",
+          "team": "coventry city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Positive Middlesbrough injury update after Bolton as Callum Brittain change explained",
+          "source": "",
+          "time_ago": "17h",
+          "team": "coventry city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Coventry+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ],
       "away_news": [
@@ -22099,6 +22144,24 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Brentford/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Coventry City v Brentford Team News: Andrews confirms Jensen injury",
+          "source": "",
+          "time_ago": "1d",
+          "team": "brentford",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Brentford/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Coventry vs Brentford: Keith Andrews confirms fresh injury blow ahead of Premier League away trip",
+          "source": "",
+          "time_ago": "19:10",
+          "team": "brentford",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Brentford/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -22106,7 +22169,17 @@
       "home_team": "crystal palace",
       "away_team": "bournemouth",
       "kickoff": "2026-12-30T19:30:00+00:00",
-      "home_news": [],
+      "home_news": [
+        {
+          "headline": "Team news: Your Palace XI to face Arsenal",
+          "source": "",
+          "time_ago": "13:00",
+          "team": "crystal palace",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Crystal+Palace/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ],
       "away_news": [
         {
           "headline": "Bournemouth dealt early blow ahead of Crystal Palace clash as key defender receives one-match suspension",
@@ -22115,6 +22188,24 @@
           "team": "bournemouth",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Bournemouth/Injuries+and+Suspensions",
           "first_seen": "2026-12-27T15:50:09.282713+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Bournemouth’s Julian araujo is back in training, with a return date in sight for late December: Report",
+          "source": "",
+          "time_ago": "13:35",
+          "team": "bournemouth",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Bournemouth/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Bournemouth’s Julian Araujo Faces a January Decision as Celtic’s Right-Back Problems Deepen – Analysis",
+          "source": "",
+          "time_ago": "13:49",
+          "team": "bournemouth",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Bournemouth/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
           "is_injury_concern": false
         }
       ]
@@ -22214,6 +22305,42 @@
           "team": "arsenal",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Big boost for Arsenal as injured star could return vs Fulham tonight",
+          "source": "",
+          "time_ago": "2h",
+          "team": "arsenal",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Arsenal Team News against Fulham: Saka, Timber",
+          "source": "",
+          "time_ago": "16h",
+          "team": "arsenal",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Arsenal get major injury boost as training photos released before Fulham",
+          "source": "",
+          "time_ago": "1d",
+          "team": "arsenal",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Arsenal Starting XI vs Fulham: Confirmed Team News and Predicted Lineup",
+          "source": "",
+          "time_ago": "16:30",
+          "team": "arsenal",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Arsenal/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
           "is_injury_concern": false
         }
       ]
@@ -22321,6 +22448,24 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Manchester United vs Sunderland preview: Prediction, probable lineups, tactics, Team News & key stats",
+          "source": "",
+          "time_ago": "21h",
+          "team": "man united",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Manchester United Starting XI vs Sunderland: Confirmed Team News and Predicted Lineup",
+          "source": "",
+          "time_ago": "15:39",
+          "team": "man united",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Manchester+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ],
       "away_news": [
@@ -22403,6 +22548,24 @@
           "team": "sunderland",
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Sunderland/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Starting xi: Is this how Sunderland will line up at Old Trafford tonight?",
+          "source": "",
+          "time_ago": "11h",
+          "team": "sunderland",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Sunderland/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Sunderland injury latest: Enzo Le Fée, Granit Xhaka and Brian Brobbey predicted return dates ahead of Manchester United",
+          "source": "",
+          "time_ago": "10:03",
+          "team": "sunderland",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Sunderland/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
           "is_injury_concern": false
         }
       ]
@@ -22501,9 +22664,46 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Newcastle+United/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Newcastle United v Nottingham Forest: Team News",
+          "source": "",
+          "time_ago": "06:08",
+          "team": "newcastle",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Newcastle+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Newcastle United handed striker boost v Nottingham Forest as £63m duo facing Premier League ban",
+          "source": "",
+          "time_ago": "63m",
+          "team": "newcastle",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Newcastle+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ],
-      "away_news": []
+      "away_news": [
+        {
+          "headline": "Jair, Schlager, Dominguez - Nottingham Forest injury state of play ahead of Newcastle clash",
+          "source": "",
+          "time_ago": "06:06",
+          "team": "nott'm forest",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Nottingham+Forest/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Nottingham Forest Team News at Newcastle United: Jair Cunha, Xaver Schlager, Nicolas Dominguez",
+          "source": "",
+          "time_ago": "17:09",
+          "team": "nott'm forest",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Nottingham+Forest/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ]
     },
     {
       "home_team": "aston villa",
@@ -22763,6 +22963,42 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Liverpool injury woes persist as Iraola issues four-man update",
+          "source": "",
+          "time_ago": "1d",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Virgil Van Dijk injury is becoming a real concern for Liverpool – What is going on with his knee?",
+          "source": "",
+          "time_ago": "1d",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Conor Bradley injury return plan revealed after 'slower than expected' recovery",
+          "source": "",
+          "time_ago": "17:38",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Iraola on Villa clash: 'I hope we can have more players than the ones we had'",
+          "source": "",
+          "time_ago": "16:49",
+          "team": "liverpool",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -22915,6 +23151,42 @@
           "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
           "first_seen": "2026-12-29T16:55:37.229479+00:00",
           "is_injury_concern": false
+        },
+        {
+          "headline": "Colwill, Palestra, Caicedo, Joao Pedro: Latest Chelsea Team News to face Ipswich",
+          "source": "",
+          "time_ago": "5h",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Morgan Rogers' Fantasy Premier League team is exposed amid Chelsea ban",
+          "source": "",
+          "time_ago": "7h",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Xabi Alonso reveals fresh injury blow for £47m Chelsea star before Ipswich Town clash",
+          "source": "",
+          "time_ago": "47m",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Chelsea ban players and staff from playing Fantasy Premier League, Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao Pedro's injury return",
+          "source": "",
+          "time_ago": "20:00",
+          "team": "chelsea",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Chelsea/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
         }
       ]
     },
@@ -22922,14 +23194,98 @@
       "home_team": "leeds",
       "away_team": "everton",
       "kickoff": "2027-01-01T20:00:00+00:00",
-      "home_news": [],
-      "away_news": []
+      "home_news": [
+        {
+          "headline": "Team News: Leeds United (H)",
+          "source": "",
+          "time_ago": "1d",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Daniel Farke's Leeds United team news for Everton visit with key men question marks as star misses training",
+          "source": "",
+          "time_ago": "16:21",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Daniel Farke Leeds United news conference live: Anton Stach, injury update, Everton",
+          "source": "",
+          "time_ago": "15:39",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Leeds United injury latest with Anton Stach & Gabi Gudmundsson updates ahead of Everton",
+          "source": "",
+          "time_ago": "14:59",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "FPL notes: Hull injury latest, Elvedi’s appeal + Calvert-Lewin’s away form",
+          "source": "",
+          "time_ago": "12:55",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Tuchel told who must replace Kane if England star gets injured again",
+          "source": "",
+          "time_ago": "10:14",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Injury-ravaged Hull City suffer first home Premier League defeat to Leeds United",
+          "source": "",
+          "time_ago": "21:45",
+          "team": "leeds",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ],
+      "away_news": [
+        {
+          "headline": "Tues Team News: Donnarumma + Barry benched",
+          "source": "",
+          "time_ago": "21h",
+          "team": "everton",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Everton/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ]
     },
     {
       "home_team": "brighton",
       "away_team": "man united",
       "kickoff": "2027-01-02T12:30:00+00:00",
-      "home_news": [],
+      "home_news": [
+        {
+          "headline": "'Dunk, Mitoma, Boscagli' - Brighton Team News ahead of Manchester United and expected return dates",
+          "source": "",
+          "time_ago": "3h",
+          "team": "brighton",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Brighton/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ],
       "away_news": []
     },
     {
@@ -22965,7 +23321,17 @@
       "away_team": "hull city",
       "kickoff": "2027-01-02T15:00:00+00:00",
       "home_news": [],
-      "away_news": []
+      "away_news": [
+        {
+          "headline": "Hull City hit by another cruel injury blow as key man set for spell out",
+          "source": "",
+          "time_ago": "12h",
+          "team": "hull city",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Hull+City/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ]
     },
     {
       "home_team": "bournemouth",
@@ -22985,6 +23351,114 @@
       "home_team": "man city",
       "away_team": "tottenham",
       "kickoff": "2027-01-03T16:30:00+00:00",
+      "home_news": [],
+      "away_news": [
+        {
+          "headline": "Tottenham face quadruple suspension risk ahead of Man City trip",
+          "source": "",
+          "time_ago": "6h",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Roberto De Zerbi reveals when Sandro Tonali and Mohammed Kudus will return from injury",
+          "source": "",
+          "time_ago": "7h",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Triple Spurs injury blow as De Zerbi explains absences vs Brighton",
+          "source": "",
+          "time_ago": "1d",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Tottenham Hotspur starting xi vs Brighton: Confirmed Team News and predicted lineup",
+          "source": "",
+          "time_ago": "1d",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "Savio steps up hamstring recovery with individual grass work at Hotspur Way",
+          "source": "",
+          "time_ago": "13:49",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "De Zerbi hopeful of having Mohammed Kudus and club-record signing back for Man City game",
+          "source": "",
+          "time_ago": "13:09",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "De Zerbi on Tonali and Kudus absences",
+          "source": "",
+          "time_ago": "12:44",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        },
+        {
+          "headline": "FPL notes: Kudus + Boscagli injury update, Gross’s strong numbers",
+          "source": "",
+          "time_ago": "10:32",
+          "team": "tottenham",
+          "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Tottenham+Hotspur/Injuries+and+Suspensions",
+          "first_seen": "2026-12-30T16:46:16.422817+00:00",
+          "is_injury_concern": false
+        }
+      ]
+    },
+    {
+      "home_team": "arsenal",
+      "away_team": "brentford",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "brighton",
+      "away_team": "bournemouth",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "everton",
+      "away_team": "aston villa",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "nott'm forest",
+      "away_team": "hull city",
+      "kickoff": "2027-01-05T19:30:00+00:00",
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "sunderland",
+      "away_team": "liverpool",
+      "kickoff": "2027-01-05T20:15:00+00:00",
       "home_news": [],
       "away_news": []
     }
@@ -23699,6 +24173,15 @@
       "team": "Premier League",
       "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Injuries+and+Suspensions",
       "first_seen": "2026-12-28T19:41:12.938455+00:00",
+      "is_injury_concern": false
+    },
+    {
+      "headline": "Coventry City vs. Brentford injury, suspension list, predicted XIs",
+      "source": "",
+      "time_ago": "21h",
+      "team": "Premier League",
+      "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Injuries+and+Suspensions",
+      "first_seen": "2026-12-30T16:46:16.422817+00:00",
       "is_injury_concern": false
     }
   ]
