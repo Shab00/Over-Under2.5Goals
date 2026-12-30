@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-29T19:18:31.361868+00:00",
+  "computed_at": "2026-12-30T16:47:36.181327+00:00",
   "gameweek_start": "2027-01-01T00:00:00+00:00",
   "gameweek_end": "2027-01-04T23:59:00+00:00",
   "model_performance": {
@@ -264,6 +264,426 @@
     }
   ],
   "fixtures": [
+    {
+      "home_team": "Coventry City",
+      "away_team": "Brentford",
+      "kickoff": "2026-12-30T19:30:00",
+      "prob_homewin": 0.123,
+      "signal": "Not Home",
+      "odds": 4.47,
+      "implied_prob": 0.224,
+      "value_gap": -0.101,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 16,
+        "current_season_games": 17,
+        "pts_last5": 4,
+        "gf_last5": 5,
+        "ga_last5": 13,
+        "wins_last5": 1,
+        "form_string": "W L L D L"
+      },
+      "away_team_form": {
+        "current_season_pts": 26,
+        "current_season_games": 17,
+        "pts_last5": 6,
+        "gf_last5": 5,
+        "ga_last5": 6,
+        "wins_last5": 1,
+        "form_string": "D D W L D"
+      },
+      "home_team_home_form": {
+        "pts_last5": 9,
+        "wins_last5": 3,
+        "gf_last5": 9,
+        "ga_last5": 12,
+        "form_string": "W W W L L"
+      },
+      "away_team_away_form": {
+        "pts_last5": 8,
+        "wins_last5": 2,
+        "gf_last5": 7,
+        "ga_last5": 3,
+        "form_string": "D L W W D"
+      },
+      "h2h": {
+        "home_wins": 0,
+        "away_wins": 0,
+        "draws": 0,
+        "home_gf_avg": 0.0,
+        "summary": "Limited h2h data (0 matches found)"
+      },
+      "home_league_position": 16,
+      "away_league_position": 7,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Crystal Palace",
+      "away_team": "Bournemouth",
+      "kickoff": "2026-12-30T19:30:00",
+      "prob_homewin": 0.105,
+      "signal": "Not Home",
+      "odds": 3.86,
+      "implied_prob": 0.259,
+      "value_gap": -0.154,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 13,
+        "current_season_games": 17,
+        "pts_last5": 6,
+        "gf_last5": 9,
+        "ga_last5": 9,
+        "wins_last5": 1,
+        "form_string": "L D W D D"
+      },
+      "away_team_form": {
+        "current_season_pts": 23,
+        "current_season_games": 17,
+        "pts_last5": 2,
+        "gf_last5": 2,
+        "ga_last5": 8,
+        "wins_last5": 0,
+        "form_string": "D L L D L"
+      },
+      "home_team_home_form": {
+        "pts_last5": 4,
+        "wins_last5": 1,
+        "gf_last5": 6,
+        "ga_last5": 10,
+        "form_string": "L L L W D"
+      },
+      "away_team_away_form": {
+        "pts_last5": 9,
+        "wins_last5": 3,
+        "gf_last5": 8,
+        "ga_last5": 7,
+        "form_string": "W W W L L"
+      },
+      "h2h": {
+        "home_wins": 0,
+        "away_wins": 2,
+        "draws": 3,
+        "home_gf_avg": 1.0,
+        "summary": "Home 0W 3D 2L in last 5 meetings"
+      },
+      "home_league_position": 19,
+      "away_league_position": 12,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Fulham",
+      "away_team": "Arsenal",
+      "kickoff": "2026-12-30T19:30:00",
+      "prob_homewin": 0.03,
+      "signal": "Not Home",
+      "odds": 6.54,
+      "implied_prob": 0.153,
+      "value_gap": -0.123,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 13,
+        "current_season_games": 17,
+        "pts_last5": 2,
+        "gf_last5": 3,
+        "ga_last5": 12,
+        "wins_last5": 0,
+        "form_string": "D D L L L"
+      },
+      "away_team_form": {
+        "current_season_pts": 38,
+        "current_season_games": 17,
+        "pts_last5": 9,
+        "gf_last5": 10,
+        "ga_last5": 6,
+        "wins_last5": 2,
+        "form_string": "D D W W D"
+      },
+      "home_team_home_form": {
+        "pts_last5": 4,
+        "wins_last5": 1,
+        "gf_last5": 3,
+        "ga_last5": 9,
+        "form_string": "W D L L L"
+      },
+      "away_team_away_form": {
+        "pts_last5": 7,
+        "wins_last5": 1,
+        "gf_last5": 6,
+        "ga_last5": 5,
+        "form_string": "W D D D D"
+      },
+      "h2h": {
+        "home_wins": 1,
+        "away_wins": 2,
+        "draws": 2,
+        "home_gf_avg": 1.0,
+        "summary": "Home 1W 2D 2L in last 5 meetings"
+      },
+      "home_league_position": 18,
+      "away_league_position": 1,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Man United",
+      "away_team": "Sunderland",
+      "kickoff": "2026-12-30T19:30:00",
+      "prob_homewin": 0.275,
+      "signal": "Not Home",
+      "odds": 1.6,
+      "implied_prob": 0.625,
+      "value_gap": -0.35,
+      "edge_label": "N/A",
+      "betting_category": "double_chance",
+      "confidence": "Medium",
+      "double_chance_direction": "Back Away Win or Draw (X2)",
+      "bet_description": "Back Away Win or Draw (X2)",
+      "is_strong_fade": false,
+      "home_team_form": {
+        "current_season_pts": 14,
+        "current_season_games": 17,
+        "pts_last5": 6,
+        "gf_last5": 9,
+        "ga_last5": 8,
+        "wins_last5": 2,
+        "form_string": "L W L L W"
+      },
+      "away_team_form": {
+        "current_season_pts": 17,
+        "current_season_games": 17,
+        "pts_last5": 8,
+        "gf_last5": 8,
+        "ga_last5": 6,
+        "wins_last5": 2,
+        "form_string": "L W D D W"
+      },
+      "home_team_home_form": {
+        "pts_last5": 7,
+        "wins_last5": 2,
+        "gf_last5": 9,
+        "ga_last5": 12,
+        "form_string": "L D L W W"
+      },
+      "away_team_away_form": {
+        "pts_last5": 7,
+        "wins_last5": 2,
+        "gf_last5": 5,
+        "ga_last5": 5,
+        "form_string": "L D L W W"
+      },
+      "h2h": {
+        "home_wins": 4,
+        "away_wins": 1,
+        "draws": 0,
+        "home_gf_avg": 2.7,
+        "summary": "Home 4W 0D 1L in last 5 meetings"
+      },
+      "home_league_position": 17,
+      "away_league_position": 15,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Newcastle",
+      "away_team": "Nott'm Forest",
+      "kickoff": "2026-12-30T19:30:00",
+      "prob_homewin": 0.128,
+      "signal": "Not Home",
+      "odds": 2.12,
+      "implied_prob": 0.472,
+      "value_gap": -0.344,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 25,
+        "current_season_games": 17,
+        "pts_last5": 9,
+        "gf_last5": 10,
+        "ga_last5": 5,
+        "wins_last5": 3,
+        "form_string": "W L W W L"
+      },
+      "away_team_form": {
+        "current_season_pts": 18,
+        "current_season_games": 17,
+        "pts_last5": 6,
+        "gf_last5": 5,
+        "ga_last5": 6,
+        "wins_last5": 1,
+        "form_string": "D D D W L"
+      },
+      "home_team_home_form": {
+        "pts_last5": 4,
+        "wins_last5": 1,
+        "gf_last5": 5,
+        "ga_last5": 7,
+        "form_string": "L D W L L"
+      },
+      "away_team_away_form": {
+        "pts_last5": 2,
+        "wins_last5": 0,
+        "gf_last5": 3,
+        "ga_last5": 9,
+        "form_string": "L L D D L"
+      },
+      "h2h": {
+        "home_wins": 4,
+        "away_wins": 1,
+        "draws": 0,
+        "home_gf_avg": 2.3,
+        "summary": "Home 4W 0D 1L in last 5 meetings"
+      },
+      "home_league_position": 10,
+      "away_league_position": 13,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Aston Villa",
+      "away_team": "Liverpool",
+      "kickoff": "2026-12-30T20:15:00",
+      "prob_homewin": 0.126,
+      "signal": "Not Home",
+      "odds": 2.58,
+      "implied_prob": 0.388,
+      "value_gap": -0.261,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 28,
+        "current_season_games": 17,
+        "pts_last5": 13,
+        "gf_last5": 15,
+        "ga_last5": 4,
+        "wins_last5": 4,
+        "form_string": "W D W W W"
+      },
+      "away_team_form": {
+        "current_season_pts": 30,
+        "current_season_games": 17,
+        "pts_last5": 8,
+        "gf_last5": 5,
+        "ga_last5": 6,
+        "wins_last5": 2,
+        "form_string": "W L D W D"
+      },
+      "home_team_home_form": {
+        "pts_last5": 9,
+        "wins_last5": 2,
+        "gf_last5": 8,
+        "ga_last5": 5,
+        "form_string": "D D W D W"
+      },
+      "away_team_away_form": {
+        "pts_last5": 8,
+        "wins_last5": 2,
+        "gf_last5": 7,
+        "ga_last5": 7,
+        "form_string": "W W D L D"
+      },
+      "h2h": {
+        "home_wins": 0,
+        "away_wins": 3,
+        "draws": 2,
+        "home_gf_avg": 2.5,
+        "summary": "Home 0W 2D 3L in last 5 meetings"
+      },
+      "home_league_position": 5,
+      "away_league_position": 4,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
+    {
+      "home_team": "Ipswich Town",
+      "away_team": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00",
+      "prob_homewin": 0.099,
+      "signal": "Not Home",
+      "odds": 4.84,
+      "implied_prob": 0.207,
+      "value_gap": -0.107,
+      "edge_label": "N/A",
+      "betting_category": "strong_fade",
+      "confidence": "High",
+      "double_chance_direction": "",
+      "bet_description": "Back Away Win",
+      "is_strong_fade": true,
+      "home_team_form": {
+        "current_season_pts": 13,
+        "current_season_games": 17,
+        "pts_last5": 1,
+        "gf_last5": 1,
+        "ga_last5": 11,
+        "wins_last5": 0,
+        "form_string": "L L L L D"
+      },
+      "away_team_form": {
+        "current_season_pts": 26,
+        "current_season_games": 17,
+        "pts_last5": 10,
+        "gf_last5": 11,
+        "ga_last5": 7,
+        "wins_last5": 3,
+        "form_string": "W W D L W"
+      },
+      "home_team_home_form": {
+        "pts_last5": 3,
+        "wins_last5": 0,
+        "gf_last5": 4,
+        "ga_last5": 8,
+        "form_string": "D L D L D"
+      },
+      "away_team_away_form": {
+        "pts_last5": 7,
+        "wins_last5": 2,
+        "gf_last5": 10,
+        "ga_last5": 8,
+        "form_string": "W L L D W"
+      },
+      "h2h": {
+        "home_wins": 1,
+        "away_wins": 2,
+        "draws": 2,
+        "home_gf_avg": 1.0,
+        "summary": "Home 1W 2D 2L in last 5 meetings"
+      },
+      "home_league_position": 20,
+      "away_league_position": 8,
+      "referee": null,
+      "home_news": [],
+      "away_news": []
+    },
     {
       "home_team": "Leeds",
       "away_team": "Everton",
