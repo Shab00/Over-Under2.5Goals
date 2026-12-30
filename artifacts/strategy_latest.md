@@ -2,32 +2,28 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-Sunderland against Hull City stands out as a strong bet this week, given their recent form and home advantage. Meanwhile, the fixture between Brighton and Man United showcases a significant mismatch as Brighton continues to dominate at home.
+This week, Arsenal against Ipswich Town stands out as a solid banker bet given Arsenal's dominant form and Ipswich's struggles. Watch for Liverpool's performance against Coventry as they look to capitalize on the visitors' away woes.
 
 ## Top Picks
 ### Arsenal vs Ipswich Town - Home (Medium)
-FADE | Prob: 59% | Odds: 1.19 | Value: -25.2%
-> Arsenal are overwhelming favorites against Ipswich, who are struggling on the road. Expect a commanding performance from the Gunners at home.
-**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
+FADE | Prob: 61% | Odds: 1.19 | Value: -23.4%
+> Model signal only — no AI analysis for this fixture.
+**Action:** Back Home to Win | **Bet:** Back Home to Win | **Stake:** Small
 
 ### Liverpool vs Coventry City - Home (Medium)
-FADE | Prob: 64% | Odds: 1.25 | Value: -15.9%
-> Liverpool is looking strong against a Coventry side that has struggled away from home. They should secure a straightforward victory at Anfield.
-**Action:** Back Home (Value) | **Bet:** Back Home | **Stake:** Value Bet
-
-### Sunderland vs Hull City - Home (Medium)
-EDGE | Prob: 58% | Odds: 2.12 | Value: +10.9%
+FADE | Prob: 64% | Odds: 1.25 | Value: -16.2%
 > Model signal only — no AI analysis for this fixture.
 **Action:** Back Home to Win | **Bet:** Back Home to Win | **Stake:** Small
 
 
 ## Pundit's View on the Rest of the Card
-The strong fades this week are clear, with Coventry facing Brentford and Crystal Palace up against Bournemouth, both having woeful home records and struggling to secure points. It's best to skip the Leeds vs Everton match, as it's too close to call with both teams underperforming lately. The model is currently HOT over its last 153 confident predictions.
+Coventry City and Crystal Palace are both in dire straits, making them prime candidates for strong fades as they face Brentford and Bournemouth respectively, who have been more consistent. Meanwhile, double chances are the way to go in matches like Man United against Sunderland, where the home side's struggles may open up opportunities for an away draw or win. The model is in strong form, so trust these signals this gameweek. The model is currently HOT over its last 153 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Leeds vs Everton** - Leeds and Everton are both struggling for form, making this a tough fixture to call. It's best to skip this one as either side could come out on top.
+- **Leeds vs Everton** - Leeds and Everton are both in a precarious position, making this clash too close to call. With both sides struggling, it’s best to avoid this one.
+- **Sunderland vs Hull City** - Sunderland against Hull is a tight matchup. Given both sides are struggling for form, it's wise to skip this fixture and avoid placing bets.
 
 ## Model Form
 Model is HOT — 60.8% accuracy over last 153 confident predictions. EDGE profit: -2.07 units.
