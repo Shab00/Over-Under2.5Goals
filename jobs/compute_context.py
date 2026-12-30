@@ -670,6 +670,22 @@ def get_gameweek_window(now: datetime) -> tuple:
     return friday, monday
 
 
+# Fixtures that get pundit cards: today (from now) through the end of the day
+# FIXTURE_LOOKAHEAD_DAYS ahead, so midweek games get cards too.
+# get_gameweek_window() above is deliberately NOT used for this: it is the
+# Friday-Monday grouping key for the strategy archive and the DB, and
+# changing it would regroup (and could delete) archived runs.
+FIXTURE_LOOKAHEAD_DAYS = 5
+
+
+def get_fixture_window(now: datetime) -> tuple:
+    """(start, end) UTC range of fixtures to analyse: start of today to the
+    end of the day FIXTURE_LOOKAHEAD_DAYS ahead."""
+    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    end = start + timedelta(days=FIXTURE_LOOKAHEAD_DAYS, hours=23, minutes=59)
+    return start, end
+
+
 def betting_category(prob: float) -> str:
     """Pre-computed betting bucket from the home-win probability (pure Python)."""
     if prob >= 0.55:
@@ -721,9 +737,16 @@ def main() -> None:
     pred = pd.read_csv(PREDICTIONS_CSV)
     pred["_kd"] = pd.to_datetime(pred["kickoff_time_utc"], errors="coerce", utc=True)
     pred = pred[pred["_kd"].notna()]
+    fixture_start, fixture_end = get_fixture_window(now)
     upcoming = pred[
-        (pred["_kd"] >= gameweek_start) & (pred["_kd"] <= gameweek_end)
+        (pred["_kd"] >= fixture_start) & (pred["_kd"] <= fixture_end)
     ].copy()
+    # Fixtures without bookmaker odds are not predicted (is_predicted_fixture
+    # is 0) and their probabilities are not meaningful, so no cards for them.
+    if "is_predicted_fixture" in upcoming.columns:
+        upcoming = upcoming[
+            pd.to_numeric(upcoming["is_predicted_fixture"], errors="coerce") == 1
+        ]
     upcoming = upcoming[upcoming["_kd"] > now - timedelta(minutes=5)]
 
     if upcoming.empty:
