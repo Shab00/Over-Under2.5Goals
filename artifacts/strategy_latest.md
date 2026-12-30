@@ -2,7 +2,7 @@
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This week, Arsenal against Ipswich Town stands out as a solid banker bet given Arsenal's dominant form and Ipswich's struggles. Watch for Liverpool's performance against Coventry as they look to capitalize on the visitors' away woes.
+This gameweek features Arsenal as a standout value bet against Ipswich Town, where their home dominance is likely to shine through. Meanwhile, the biggest mismatch could be seen in the clash between Aston Villa and Liverpool, given Villa's recent struggles.
 
 ## Top Picks
 ### Arsenal vs Ipswich Town - Home (Medium)
@@ -17,13 +17,13 @@ FADE | Prob: 64% | Odds: 1.25 | Value: -16.2%
 
 
 ## Pundit's View on the Rest of the Card
-Coventry City and Crystal Palace are both in dire straits, making them prime candidates for strong fades as they face Brentford and Bournemouth respectively, who have been more consistent. Meanwhile, double chances are the way to go in matches like Man United against Sunderland, where the home side's struggles may open up opportunities for an away draw or win. The model is in strong form, so trust these signals this gameweek. The model is currently HOT over its last 153 confident predictions.
+Coventry hosting Brentford is a clear strong fade; Coventry's form is dismal and Brentford should capitalize. For double chances, Crystal Palace against Bournemouth is worth a look, with both teams struggling but Palace slightly ahead. Man United vs Sunderland is another close call, but the odds suggest a tight game. Avoid Leeds vs Everton, as it's too close to call with both sides on shaky ground. The model is HOT and in strong form, so trust these signals this week.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Leeds vs Everton** - Leeds and Everton are both in a precarious position, making this clash too close to call. With both sides struggling, it’s best to avoid this one.
-- **Sunderland vs Hull City** - Sunderland against Hull is a tight matchup. Given both sides are struggling for form, it's wise to skip this fixture and avoid placing bets.
+- **Leeds vs Everton** - Leeds and Everton are both in the midst of a rough patch, making this fixture unpredictable. It’s best to steer clear of this one as neither side can be trusted to secure the points.
+- **Sunderland vs Hull City** - This match-up is too close to call, with Sunderland and Hull both showing inconsistent form. It’s a risky proposition to bet on either side here, so best to avoid it.
 
 ## Model Form
 Model is HOT — 60.8% accuracy over last 153 confident predictions. EDGE profit: -2.07 units.
