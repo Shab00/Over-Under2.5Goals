@@ -24,7 +24,7 @@ mkdir -p snapshots/archive
 cp snapshots/predictions_latest.csv snapshots/archive/predictions_$(date -u +"%Y%m%dT%H%M%S").csv
 
 log "step: deliver telegram"
-python3 jobs/deliver_telegram.py
+python3 jobs/deliver_telegram.py || echo "[pipeline] WARNING: Telegram delivery failed - continuing"
 
 log "step: merge results"
 python3 jobs/merge_results.py || true
@@ -44,7 +44,9 @@ echo "[pipeline] Generating AI pundit strategy..."
 python jobs/generate_strategy.py
 
 echo "[pipeline] Delivering strategy to Telegram..."
-python jobs/deliver_strategy_telegram.py
+python jobs/deliver_strategy_telegram.py \
+  || { echo "[pipeline] strategy Telegram failed - retrying in 10s"; sleep 10; python jobs/deliver_strategy_telegram.py; } \
+  || echo "[pipeline] WARNING: strategy Telegram failed - continuing"
 
 echo "[pipeline] Saving to database..."
 python jobs/save_to_db.py || echo "[pipeline] DB save failed — continuing"
