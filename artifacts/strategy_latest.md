@@ -1,29 +1,29 @@
-# EPL AI Pundit Strategy - 2026-12-30
+# EPL AI Pundit Strategy - 2026-12-31
 *GPT-4o-mini | Not financial advice*
 
 ## Weekend Overview
-This round features some significant mismatches, notably Liverpool facing Coventry City, which should be an easy win for the home side. The standout value bet is Arsenal against Ipswich Town, as Arsenal's consistency makes them a solid pick.
+Arsenal looks poised to continue their dominance against Ipswich Town, making them a standout value bet. Meanwhile, Brighton's solid form gives them a considerable edge over a struggling Manchester United, highlighting the biggest mismatch in this round.
 
 ## Top Picks
 ### Arsenal vs Ipswich Town - Home (Medium)
-FADE | Prob: 61% | Odds: 1.19 | Value: -23.4%
-> Model signal only — no AI analysis for this fixture.
-**Action:** Back Home to Win | **Bet:** Back Home to Win | **Stake:** Small
+FADE | Prob: 61% | Odds: 1.19 | Value: -23.3%
+> Arsenal are looking strong at home against an Ipswich side that has struggled this season. With a great home record and Ipswich failing to click away, Arsenal should secure a comfortable win.
+**Action:** Back Home (Banker) | **Bet:** Back Home | **Stake:** Banker
 
 ### Liverpool vs Coventry City - Home (Medium)
 FADE | Prob: 64% | Odds: 1.25 | Value: -16.2%
-> Model signal only — no AI analysis for this fixture.
-**Action:** Back Home to Win | **Bet:** Back Home to Win | **Stake:** Small
+> Liverpool should have too much quality for Coventry City, especially at Anfield. The home side's form has been solid, while Coventry continues to struggle on the road.
+**Action:** Back Home (Value) | **Bet:** Back Home | **Stake:** Value Bet
 
 
 ## Pundit's View on the Rest of the Card
-In the strong fades, Coventry City and Crystal Palace are struggling against Brentford and Bournemouth, respectively, both teams showing poor form. For double chances, Man United should be backed against Sunderland, as their recent home form is a positive factor, while Newcastle's matchup against Nott'm Forest presents a similar opportunity. Lastly, fixtures like Leeds vs Everton are too close to call, making them skips for this card. The model is currently HOT over its last 153 confident predictions.
+Starting with strong fades, Brighton should dominate against a floundering Manchester United, who are yet to find their footing on the road. In other fixtures, Nott'm Forest vs Fulham presents a decent double chance for backing the away side, as both teams are struggling but Fulham’s recent form offers some hope. Lastly, avoid the Leeds vs Everton clash as the odds suggest it’s too close to call, with both teams displaying mixed form recently. The model is currently HOT over its last 163 confident predictions.
 
 ## Value Bets (EDGE)
 
 ## Avoid This Week
-- **Leeds vs Everton** - Leeds vs Everton is a tough call; both teams have been inconsistent. It's best to skip this fixture as it could go either way.
-- **Sunderland vs Hull City** - Sunderland vs Hull City is tightly matched, and neither side has shown enough consistency to warrant a bet. This match is a pass.
+- **Leeds vs Everton** - Leeds vs Everton is too close to call given both teams' recent forms and mixed results. The odds suggest a tight contest, making this one to skip.
+- **Sunderland vs Hull City** - Sunderland hosting Hull City presents a matchup that feels too evenly matched given their respective forms and league positions. It's a situation best avoided.
 
 ## Model Form
-Model is HOT — 60.8% accuracy over last 153 confident predictions. EDGE profit: -2.07 units.
+Model is HOT — 62.6% accuracy over last 163 confident predictions. EDGE profit: -2.07 units.
