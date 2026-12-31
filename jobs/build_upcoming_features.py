@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import json
 import requests
 import pandas as pd
 import joblib
@@ -24,6 +25,59 @@ region = 'uk,eu'
 markets = 'h2h,totals,spreads'
 url = (f"https://api.the-odds-api.com/v4/sports/{sport_key}/odds/"
        f"?apiKey={API_KEY}&regions={region}&markets={markets}")
+
+# Odds API credits are limited (free plan: 500/month; this call costs
+# regions x markets = 6 credits). Keep the last response on disk and only
+# call the API when it is older than ODDS_CACHE_MAX_AGE_HOURS. If the API
+# fails (quota, outage) the cached odds are used instead of failing the run.
+ODDS_CACHE = BASE / "data/processed/odds_api_cache.json"
+ODDS_CACHE_MAX_AGE_HOURS = float(os.environ.get("ODDS_CACHE_MAX_AGE_HOURS", "20"))
+
+
+def _read_odds_cache():
+    """(events, fetched_at) from the cache file, or (None, None)."""
+    try:
+        blob = json.loads(ODDS_CACHE.read_text(encoding="utf-8"))
+        fetched = datetime.datetime.fromisoformat(blob["fetched_at_utc"])
+        if fetched.tzinfo is None:
+            fetched = fetched.replace(tzinfo=datetime.timezone.utc)
+        events = blob["data"]
+        if not isinstance(events, list):
+            return None, None
+        return events, fetched
+    except Exception:
+        return None, None
+
+
+def get_odds_events():
+    """Odds API events: from the cache if fresh, else from the API (and
+    cached), else from a stale cache if the API fails."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    cached, fetched = _read_odds_cache()
+    if cached is not None:
+        age_h = (now - fetched).total_seconds() / 3600
+        if age_h < ODDS_CACHE_MAX_AGE_HOURS:
+            print(f"[upcoming_features] using cached odds ({age_h:.1f}h old, "
+                  f"limit {ODDS_CACHE_MAX_AGE_HOURS:g}h) - no API credits used")
+            return cached
+    try:
+        data = requests.get(url, timeout=30).json()
+    except Exception as exc:  # network error, bad JSON
+        data = {"message": f"request failed: {exc}"}
+    if isinstance(data, list):
+        ODDS_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        ODDS_CACHE.write_text(
+            json.dumps({"fetched_at_utc": now.isoformat(), "data": data}),
+            encoding="utf-8",
+        )
+        print(f"[upcoming_features] fetched fresh odds from API ({len(data)} events)")
+        return data
+    print("[upcoming_features][error] Odds API error or quota issue:", data)
+    if cached is not None:
+        age_h = (now - fetched).total_seconds() / 3600
+        print(f"[upcoming_features][warn] falling back to cached odds ({age_h:.1f}h old)")
+        return cached
+    raise Exception("Odds API error and no cached odds available.")
 
 TEAM_MAP = {
     'manchester united': 'Man United',
@@ -348,11 +402,7 @@ def main():
     df_upcoming['away_team'] = df_upcoming['AwayTeam'].str.strip().str.lower()
     df_upcoming['date'] = pd.to_datetime(df_upcoming['Date']).dt.tz_localize(None).dt.normalize()
 
-    response = requests.get(url)
-    data = response.json()
-    if not isinstance(data, list):
-        print("[upcoming_features][error] Odds API error or quota issue:", data)
-        raise Exception("Odds API error.")
+    data = get_odds_events()
 
     all_rows = []
     for event in data:
